@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title> Lista di entità nominate per i testi codificati in COVerLeSS
+                </title>
+                <respStmt>
+                    <resp>Conversione TEI P5 a cura di</resp>
+                    <name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+
+
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition n="1">Digital edition - <date when="2026-08">August 2026</date></edition>
+                <respStmt>
+                    <resp>Digital edition project coordineted by</resp>
+                    <name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <authority ref="coverlessListOrganization.xml#UniPI">Università di
+                    Pisa</authority>
+                <date when="2026">2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+                        4.0</licence>
+                </availability>
+                <idno type="filename">coverlessListWork.xml</idno>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Born digital.</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p>This is a template for a minimal TEI header with the mandatory components</p>
+        </body>
+
+        <back>
+            <div type="work">
+                <listBibl xml:id="bibliografia">
+
+                    <biblStruct type="romanzo" xml:id="ammazzatoio">
+                        <monogr>
+                            <author ref="coverlessListPerson.xml#émileZola">Émile Zola</author>
+                            <title type="main" level="m">L’Assommoir</title>
+                            <imprint>
+                                <publisher>Charpentier</publisher>
+                                <pubPlace ref="coverlessListPlace.xml#Paris">Paris</pubPlace>
+                                <date when="1877">1877</date>
+                            </imprint>
+                        </monogr>
+                    </biblStruct>
+
+                    <biblStruct type="romanzo" xml:id="laCuree">
+                        <monogr>
+                            <author ref="coverlessListPerson.xml#émileZola">Émile Zola</author>
+                            <title type="main" level="m">La Curée</title>
+                            <imprint>
+                                <publisher>Charpentier</publisher>
+                                <pubPlace ref="coverlessListPlace.xml#Paris">Paris</pubPlace>
+                                <date when="1872">1872</date>
+                            </imprint>
+                        </monogr>
+                    </biblStruct>
+
+                    <biblStruct type="romanzo" xml:id="ventreDeParis">
+                        <monogr>
+                            <author ref="coverlessListPerson.xml#émileZola">Émile Zola</author>
+                            <title type="main" level="m">Le Ventre de Paris</title>
+                            <imprint>
+                                <publisher>Charpentier</publisher>
+                                <pubPlace ref="coverlessListPlace.xml#Paris">Paris</pubPlace>
+                                <date when="1873">1873</date>
+                            </imprint>
+                        </monogr>
+                    </biblStruct>
+
+
+                    <biblStruct type="romanzo" xml:id="rougonMacquart">
+                        <monogr>
+                            <author ref="coverlessListPerson.xml#émileZola">Émile Zola</author>
+                            <title type="main" level="m">Les Rougon-Macquart</title>
+                            <title type="sub">Histoire naturelle et sociale d’une famille sous le
+                                Second Empire</title>
+
+
+                            <imprint>
+                                <publisher>Charpentier</publisher>
+                                <pubPlace ref="coverlessListPlace.xml#Paris">Paris</pubPlace>
+                                <date from="1871" to="1893">1871–1893</date>
+                            </imprint>
+
+
+                            <imprint>
+                                <publisher>Lacroix</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date when="1871">1871</date>
+                            </imprint>
+
+                            <imprint>
+                                <publisher>Georges Charpentier</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date from="1873" to="1880">1873–1880</date>
+                            </imprint>
+
+                            <imprint>
+                                <publisher>Marpon &amp; Flammarion</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date from="1881" to="1890">1881–1890</date>
+                            </imprint>
+
+                            <imprint>
+                                <publisher>Fasquelle</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date from="1891" to="1893">1891–1893</date>
+                            </imprint>
+
+                        </monogr>
+                    </biblStruct>
+
+                    <biblStruct type="fictional" xml:id="reminiscenzeFanciulloPortento">
+                        <monogr>
+                            <author cert="unknown">Unknown</author>
+                            <title type="main" level="a">Reminiscenze poetiche d’un fanciullo
+                                portento</title>
+                            <imprint>
+                                <publisher cert="unknown">Unknown</publisher>
+                                <pubPlace cert="unknown">Unknown</pubPlace>
+                                <date cert="unknown">Unknown</date>
+                            </imprint>
+                        </monogr>
+                    </biblStruct>
+
+
+                </listBibl>
+
+
+            </div>
+        </back>
+    </text>
+
+</TEI>

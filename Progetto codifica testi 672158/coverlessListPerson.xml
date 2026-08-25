@@ -1,0 +1,392 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title> Lista di entità nominate per i testi codificati in COVerLeSS
+				</title>
+				<respStmt>
+					<resp>Conversione TEI P5 a cura di</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+					
+					
+				</respStmt>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2026-08">August 2026</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+			</editionStmt>
+			<publicationStmt>				
+				<authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+				<idno type="filename">coverlessListPerson.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<listPerson xml:id="ListPerson">
+
+					 <!-- Poeta Romantico-->
+					<person xml:id="giovanniScavia">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/99368758"/>
+							<forename>Giovanni</forename>
+							<surname>Scavia</surname>	
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1821">1821</date>
+							<placeName ref="TEI-ListPlace.xml#castellazzoBormida">Castellazzo Bormida</placeName>
+						</birth>
+						<death>
+							<date when="1897">1897</date>
+							<placeName ref="TEI-ListPlace.xml#castellazzoBormida">Castellazzo Bormida</placeName>
+						</death>
+						<note>
+							<p>letterato, educatore e sacerdote italiano.</p>
+						</note>
+					</person>
+					
+					<person xml:id="Michele">
+						<persName type="real" role="unknown" cert="medium">
+							<forename>Michele</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Mentioned by the author alongside Felice, probably author's friends, though unknown for certain.</p>
+						</note>
+					</person>
+					
+					<person xml:id="Felice">
+						<persName type="real" role="unknown" cert="medium">
+							<forename>Felice</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Mentioned by the author alongside Michele, probably author's friends, though unknown for certain.</p>
+						</note>
+					</person>
+
+					<person xml:id="Ada">
+						<persName type="fictional" role="protagonist">
+							<forename>Ada</forename>
+						</persName>
+						<sex>F</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>donzella</p>
+						</note>
+					</person>
+
+					<person xml:id="Ulrico">
+						<persName type="fictional" role="protagonist">
+							<forename>Ulrico</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>garzone</p>
+						</note>
+					</person>
+
+					<person xml:id="Tristano">
+						<persName type="fictional" role="antagonist">
+							<forename>Tristano</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Definito "rio", malvagio.</p>
+						</note>
+					</person>
+
+					<person xml:id="Saur">
+						<persName type="fictional" role="mount">
+							<forename>Saur</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Bruno corsiero.</p>
+						</note>
+					</person>
+
+					<person xml:id="fernandoFontana">
+						<persName cert="low" type="real" role="author">
+							<forename>Fernando</forename>
+							<surname>Fontana</surname>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Non è chiaro, a mie ricerche, se l'autore dell'articolo possa essere Ferdinando Fontana, commediografo e librettista italiano.</p>
+						</note>
+					</person>
+
+					<!-- Bruco-->
+
+					<person xml:id="Nemo">
+						<persName type="unknown" role="unknown">
+							<forename>Nemo</forename>
+						</persName>
+						<sex>Unknown</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Mentore della Farfalla</p>
+						</note>
+					</person>
+
+					<person xml:id="Esopo">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/64013451"></ref>
+							<forename>Esopo
+							</forename>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="-0620" cert="low">620 a.C.</date>
+							<placeName ref="TEI-ListPlace.xml#Nesebăr">Nesebăr</placeName>
+						</birth>
+						
+						<death>
+							<date when="-0564" cert="low">564 a.C.</date>
+							<placeName ref="TEI-ListPlace.xml#Delfi">Delfi</placeName>
+							</death>
+
+						<note>
+							<p>Favolista greco</p>
+						</note>
+					</person>
+
+					<person xml:id="Bruco">
+						<persName type="unknown" role="author">
+							<forename>Bruco</forename>
+							<addName cert="high" type="pseudonym"></addName>
+						</persName>
+						<sex>Unknown</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						
+						<note>
+							<p>Probabile pseudonimo.</p>
+						</note>
+					</person>
+
+					<!-- Bibl 1-->
+
+					<person xml:id="émileZola">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/en/viaf/32004502"></ref>
+							<forename>Émile
+							</forename>
+							<surname>Zola</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1840">1840</date>
+							<placeName ref="TEI-ListPlace.xml#Paris">Paris</placeName>
+						</birth>
+						
+						<death>
+							<date when="1902">1902</date>
+							<placeName ref="TEI-ListPlace.xml#Paris">Paris</placeName>
+							</death>
+
+						<note>
+							<p>Romanziere, giornalista e drammaturgo francese.</p>
+						</note>
+					</person>
+
+					<person xml:id="Gervasia">
+						<persName type="fictional" role="protagonist">
+							<forename>Gervasia</forename>
+						</persName>
+						<sex>F</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Operaia, lavandaia.</p>
+						</note>
+					</person>
+
+					<person xml:id="Lantier">
+						<persName type="fictional" role="antagonist">
+							<forename>Lantier</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Operaio. </p>
+						</note>
+					</person>
+
+					<person xml:id="Couprau">
+						<persName type="fictional" role="secondProtagonist">
+							<forename>Couprau</forename>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Operaio. </p>
+						</note>
+					</person>
+
+					<person xml:id="Labe">
+						<persName type="fictional" role="secondaryCharacter">
+							<forename>Labe</forename>
+						</persName>
+						<sex>F</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						<note>
+							<p>Fanciulletta di 8 anni.</p>
+						</note>
+					</person>
+
+					<person xml:id="Cassandra">
+						<persName type="mythological" role="prophetess">
+							<ref target="http://viaf.org/viaf/64013451"></ref>
+							<forename>Cassandra
+							</forename>
+						</persName>
+						<sex>F</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+
+						<note>
+							<p>Profetessa della mitologia greca.</p>
+						</note>
+					</person>
+					
+					<person xml:id="Nimpha">
+						<persName type="unknown" role="author">
+							<forename>Nimpha</forename>
+							<addName cert="high" type="pseudonym"></addName>
+						</persName>
+						<sex>Unknown</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						
+						<note>
+							<p>Probabile pseudonimo.</p>
+						</note>
+					</person>
+
+					<!-- Bibl 2-->
+
+					<person xml:id="lucianoArnaldi">
+						<persName type="fictional" role="protagonist">
+							<forename>Luciano</forename>
+							<surname>Arnaldi</surname>
+						</persName>
+						<sex>M</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						
+						<note>
+							<p>Probabile pseudonimo.</p>
+						</note>
+					</person>
+
+					<person xml:id="arnaldi">
+						<persName type="family" role="protagonist">
+							<surname>Arnaldi</surname>
+						</persName>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						
+						<note>
+							<p>Famiglia Arnaldi</p>
+						</note>
+					</person>
+
+					<person xml:id="Boemo">
+						<persName type="unknown" role="author">
+							<forename>Boemo</forename>
+							<addName cert="high" type="pseudonym"></addName>
+						</persName>
+						<sex>Unknown</sex>
+						<birth cert="unknown">
+						</birth>
+						<death cert="unknown">
+						</death>
+						
+						<note>
+							<p>Probabile pseudonimo.</p>
+						</note>
+					</person>
+
+
+					
+				</listPerson>
+
+				
+
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<p>This is a template for a minimal TEI header with the mandatory components</p>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title> Lista di entità nominate per i testi codificati in COVerLeSS
+				</title>
+				<respStmt>
+					<resp>Conversione TEI P5 a cura di</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+
+
+				</respStmt>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2026-08">August 2026</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+			</editionStmt>
+			<publicationStmt>
+				<authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+				<idno type="filename">coverlessListPerson.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<listPlace xml:id="ListPlace">
+
+					<!-- Generali-->
+
+					<place xml:id="Bientina" type="real">
+						<placeName ref="https://www.geonames.org/3182040/bientina.html">Bientina</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+					</place>
+
+					<place xml:id="CA" type="real">
+						<placeName ref="https://www.geonames.org/2525473/cagliari.html">Cagliari</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+					</place>
+					<place xml:id="PI" type="real">
+						<placeName ref="https://www.geonames.org/3170647/pisa.html">Pisa</placeName>
+						<country key="IT">Italia</country>
+						<note></note>	
+					</place>
+					<!-- Poeta Romantico-->
+
+					<place xml:id="Toledo" type="real">
+						<placeName ref="https://www.geonames.org/2510409/">Toledo</placeName>
+						<country key="ES">Spagna</country>
+						<note></note>
+
+					</place>
+
+					<place xml:id="Calabria" type="real">
+						<placeName ref="https://www.geonames.org/2525468/calabria.html">Calabria</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+
+					</place>
+
+					<place xml:id="Puglia" type="real">
+						<placeName ref="https://www.geonames.org/3169778/puglia.html">Puglia</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+
+					</place>
+
+					<place xml:id="Sicilia" type="real">
+						<placeName ref="https://www.geonames.org/2523119/sicilia.html">Sicilia</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+
+					</place>
+
+					<place xml:id="castellazzoBormida" type="real">
+						<placeName ref="https://www.wikidata.org/wiki/Q364547">Castellazzo Bormida</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+					</place>
+
+					<place xml:id="Nesebăr" type="real">
+						<placeName ref="https://www.wikidata.org/wiki/Q193241">Nesebăr</placeName>
+						<country key="BG">Bulgaria</country>
+						<note></note>
+					</place>
+
+					<place xml:id="Delfi" type="real">
+						<placeName ref="https://www.geonames.org/263219/delphi.html">Delfi</placeName>
+						<country key="GR">Grecia</country>
+						<note></note>
+					</place>
+
+
+					<!-- Bruco-->
+
+					<!-- Bibl 1-->
+
+					<place xml:id="morgueParis" type="real">
+						<placeName ref="https://www.wikidata.org/wiki/Q124061889">Morgue de Paris</placeName>
+						<country key="FR">Francia</country>
+						<note></note>
+					</place>
+
+					<place xml:id="Paris" type="real">
+						<placeName ref="https://www.wikidata.org/wiki/Q90">Paris</placeName>
+						<country key="FR">Francia</country>
+						<note></note>
+					</place>
+
+					<place xml:id="Babilonia">
+						<placeName ref="https://www.wikidata.org/wiki/Q5684">Babilonia</placeName>
+						<country key="IQ">Iraq</country>
+						
+						<event type="destruction" when="-0539">
+							<desc>Distruzione della città.</desc>
+						</event>
+					</place>
+
+
+					<!-- Bibl 2-->
+
+					<place xml:id="torino" type="real">
+						<placeName ref="https://www.geonames.org/3165524/turin.html">Torino</placeName>
+						<country key="IT">Italia</country>
+						<note></note>
+					</place>
+
+
+				</listPlace>
+
+
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<p>This is a template for a minimal TEI header with the mandatory components</p>
+		</body>
+	</text>
+</TEI>

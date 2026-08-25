@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title> Lista di entità nominate per i testi codificati in COVerLeSS
+				</title>
+				<respStmt>
+					<resp>Conversione TEI P5 a cura di</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+					
+					
+				</respStmt>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2026-08">August 2026</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+				</respStmt>
+			</editionStmt>
+			<publicationStmt>
+				
+				<authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+				<idno type="filename">coverlessListPerson.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+                <p>.</p>
+            </sourceDesc>
+		</fileDesc>
+        <encodingDesc>
+            <classDecl>
+                <taxonomy xml:id="ListTaxonomy">
+                    <category xml:id="romanticismo">
+                        <catDesc><term type="themes">Romanticismo</term>:Il testo parla, genericamente parlando, di qualcosa che ha a che fare con il Romanticismo.</catDesc>
+                    </category>
+                    <category xml:id="poesiaRomantica">
+                        <catDesc><term type="themes">Poesia romantica</term>:Il testo contiene passi di poesia romantica.</catDesc>
+                    </category>
+                    <category xml:id="prostituzione">
+                        <catDesc><term type="themes">Povertà</term>:Il testo parla di episodi/del tema della prostituzione.</catDesc>
+                    </category>
+                    <category xml:id="povertà">
+                        <catDesc><term type="themes">Povertà</term>:Il testo parla di episodi/del tema della povertà.</catDesc>
+                    </category>
+					<category xml:id="esclusioneSociale">
+						<catDesc><term type="themes">Esclusione sociale</term>:Il testo parla di/include episodi di esclusione sociale.</catDesc>
+					</category>
+					<category xml:id="degradazioneSociale">
+                        <catDesc><term type="themes">Degradazione sociale</term>:Il testo parla di episodi di degradazione sociale.</catDesc>
+                    </category>
+					<category xml:id="violenzaFamiliare">
+                        <catDesc><term type="themes">Violenza familiare</term>:Il testo parla di episodi di violenza familiare.</catDesc>
+                    </category>
+					<category xml:id="degradazioneMorale">
+                        <catDesc><term type="themes">Degradazione morale</term>:Il testo parla di episodi di degradazione morale.</catDesc>
+                    </category>
+					<category xml:id="criticaSociale">
+						<catDesc><term type="themes">Critica sociale</term>:Il testo è considerabile una critica sociale.</catDesc>
+					</category>
+					<category xml:id="plagio">
+                        <catDesc><term type="themes">Plagio</term>:Il testo parla di episodi di plagio.</catDesc>
+                    </category>
+					<category xml:id="fotografia">
+                        <catDesc><term type="themes">Fotografia</term>:Il testo ha come tema presente la fotografia.</catDesc>
+                    </category>
+					<category xml:id="poesia">
+						<catDesc><term type="themes">Poesia</term>:Il testo ha come tema presente la poesia/contiene poesia(e).</catDesc>
+					</category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<p>This is a template for a minimal TEI header with the mandatory components</p>
+		</body>
+	</text>
+</TEI>

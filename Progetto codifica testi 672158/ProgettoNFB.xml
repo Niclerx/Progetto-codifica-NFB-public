@@ -1,0 +1,2051 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE teiCorpus SYSTEM "tei_all.dtd">
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="it">
+      <fileDesc>
+         <titleStmt>
+            <title>Corpus di 2 articoli e 2 entrate bibliografiche de 'La Farfalla'</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name xml:id="NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+            </edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+				<idno type="filename">ProgettoNFB.xml</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Born digital: non esiste aluna fonte precedente di questo esatto corpus.</p>
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>Codifica realizzata come progetto di esame per l'esame di codifica di testi.</p>
+        </projectDesc>
+        <editorialDecl>
+           <hyphenation>
+              <p>Si è scelto di mantenere i trattini di marcatura degli "a capo" in fine riga, in favore di una resa più fedele alla fonte primaria, e per una visualizzazione più corretta in html</p>
+           </hyphenation>
+           <normalization>
+              <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di
+                 esplicitarne la semantica con l'uso del tag corrispondente.</p>
+           </normalization>
+           <punctuation>
+              <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata
+                 usando il carattere corrispondente.</p>
+           </punctuation>
+           <quotation>
+              <p>Tutti i marcatori di discorso diretto sono stati mantenuti.</p>
+              <p>Si è scelto di usare il tag <tag>said</tag> per le occorrenze di discorso diretto, sia in caso di prosa che in caso di poesia.</p>
+           </quotation>
+           <interpretation>
+              <p>Si è scelto di indicare con <tag>unclear</tag> le occorrenze di elementi poco chiari/assenti sulla fonte primaria, quali lettere illeggibili e parole incomplete. All'interno del <tag>unclear</tag> è indicata la parola completa/il carattere mancante.</p>
+               <p>Si è scelto di usare il tag <tag>choice</tag> per indicare alcune scelte interpretative quali (presunti) errori di battitura e simili, utilizzando anche <tag>sic</tag> e <tag>corr</tag> per indicare la versione originale e quella corretta.</p>
+           </interpretation>
+        </editorialDecl>
+     </encodingDesc>
+     <profileDesc>
+        <creation>
+           <placeName ref="coverlessListPlace.xml#CA">Bientina</placeName>
+           <date when="23-07-2026">23 Luglio 2026</date>
+        </creation>
+        <abstract>
+           <p>Questo corpus contiene due articoli e due entrate bibliografiche della rivista 'La Farfalla'. I 4 contributi sono presentati separatamente, accompagnati da una versione image-based.</p>
+        </abstract>
+        <langUsage>
+           <language ident="it">Italiano</language>
+        </langUsage>
+     </profileDesc>
+     <revisionDesc>
+        <change status="draft" when="2026-08-23" resp="#NFB">Prima versione: 23 Agosto 2026</change>
+     </revisionDesc>
+  </teiHeader>
+  <TEI>
+    <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Alla riscossa, (elucubrazione di Bruco)</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+            </edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                  <analytic>
+                     <title level="a">Alla riscossa, (elucubrazione di Bruco)</title>
+                     <author ref="coverlessListPerson.xml#Bruco">Bruco</author>
+                  </analytic>
+                  <monogr>
+                     <title level="j" xml:id="farfalla">La Farfalla</title>
+                     <imprint>
+                        <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                        <date when="1876">1876</date>
+                     </imprint>
+                     <biblScope unit="volume">1</biblScope>
+                     <biblScope unit="issue">7</biblScope>
+                     <biblScope unit="page">54</biblScope>
+                  </monogr>
+               </biblStruct>
+            </listBibl>
+            
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>Codifica realizzata come progetto di esame per l'esame di codifica di testi.</p>
+        </projectDesc>
+        <editorialDecl>
+           <hyphenation>
+              <p>Si è scelto di mantenere i trattini di marcatura degli "a capo" in fine riga, in favore di una resa più fedele alla fonte primaria, e per una visualizzazione più corretta in html</p>
+           </hyphenation>
+           <normalization>
+              <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di
+                 esplicitarne la semantica con l'uso del tag corrispondente.</p>
+           </normalization>
+           <punctuation>
+              <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata
+                 usando il carattere corrispondente.</p>
+           </punctuation>
+           <quotation>
+              <p>Tutti i marcatori di discorso diretto sono stati mantenuti.</p>
+              <p>Si è scelto di usare il <tag>said</tag> per le occorrenze di discorso diretto, sia in caso di prosa che in caso di poesia</p>
+           </quotation>
+           <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+           <interpretation>
+                  <p>Si è scelto di indicare con <tag>unclear</tag> le occorrenze di elementi poco chiari/assenti sulla fonte primaria, quali lettere illeggibili e parole incomplete. All'interno del <tag>unclear</tag> è indicata la parola completa/il carattere mancante.</p>
+               </interpretation>
+        </editorialDecl>
+     </encodingDesc>
+     <profileDesc>
+      <textClass>
+           <keywords>
+              <term type="text" subtype="cronaca_letteraria">Articolo in rivista</term>
+           </keywords>
+			<keywords scheme="#ListTaxonomy">
+              <term type="themes" ref="coverlessTassonomia.xml#prostituzione">Prostituzione</term>
+              <term type="themes" ref="coverlessTassonomia.xml#povertà">Povertà</term>
+              <term type="themes" ref="coverlessTassonomia.xml#esclusioneSociale">Esclusione sociale</term>
+           </keywords>
+        </textClass>
+        <creation>
+           <placeName ref="coverlessListPlace.xml#CA">Bientina</placeName>
+           <date when="23-07-2026">26 Luglio 2026</date>
+        </creation>
+        <abstract>
+<p>In questo articolo, Bruco si propone come difensore delle giovani donne, costrette, principalmente a causa della miseria economica, a prostituirsi. Bruco giustifica il 'mercanteggiare' dell'onore in quanto ultima risorsa per poter uscire dalla miseria, non solo personale, ma della famiglia intera della prostituta. Infine l'autore insiste sulla diffusione del fenomeno, ritenendo che le disparità economiche e la povertà stiano crescendo.</p></abstract>
+        <langUsage>
+           <language ident="it">Italiano</language>
+           <language ident="fr">Francese</language>
+        </langUsage>
+     </profileDesc>
+    </teiHeader>
+    <facsimile>
+      <surface xml:id="s1">
+  <graphic xml:id="g1" url="Farfalla_1876_0_1_7_54.png" width="932px" height="1324px"/>
+
+  <zone xml:id="z001" ulx="115" uly="75" lrx="438" lry="107"/>
+  <zone xml:id="z002" ulx="159" uly="108" lrx="392" lry="136"/>
+  <zone xml:id="z003" ulx="89" uly="158" lrx="468" lry="185"/>
+  <zone xml:id="z004" ulx="89" uly="182" lrx="468" lry="203"/>
+  <zone xml:id="z005" ulx="90" uly="203" lrx="465" lry="221"/>
+  <zone xml:id="z006" ulx="94" uly="221" lrx="461" lry="237"/>
+  <zone xml:id="z007" ulx="91" uly="237" lrx="462" lry="253"/>
+  <zone xml:id="z008" ulx="89" uly="256" lrx="212" lry="270"/>
+  <zone xml:id="z009" ulx="117" uly="272" lrx="464" lry="289"/>
+  <zone xml:id="z010" ulx="85" uly="287" lrx="463" lry="308"/>
+  <zone xml:id="z011" ulx="87" uly="309" lrx="462" lry="328"/>
+  <zone xml:id="z012" ulx="86" uly="328" lrx="461" lry="343"/>
+  <zone xml:id="z013" ulx="85" uly="346" lrx="460" lry="362"/>
+  <zone xml:id="z014" ulx="87" uly="362" lrx="456" lry="381"/>
+  <zone xml:id="z015" ulx="88" uly="381" lrx="458" lry="400"/>
+  <zone xml:id="z016" ulx="86" uly="400" lrx="459" lry="414"/>
+  <zone xml:id="z017" ulx="86" uly="415" lrx="463" lry="430"/>
+  <zone xml:id="z018" ulx="87" uly="431" lrx="459" lry="448"/>
+  <zone xml:id="z019" ulx="87" uly="450" lrx="163" lry="467"/>
+  <zone xml:id="z020" ulx="114" uly="486" lrx="460" lry="503"/>
+  <zone xml:id="z021" ulx="86" uly="504" lrx="458" lry="521"/>
+  <zone xml:id="z022" ulx="86" uly="523" lrx="460" lry="538"/>
+  <zone xml:id="z023" ulx="87" uly="536" lrx="459" lry="557"/>
+  <zone xml:id="z024" ulx="86" uly="558" lrx="458" lry="574"/>
+  <zone xml:id="z025" ulx="86" uly="573" lrx="457" lry="592"/>
+  <zone xml:id="z026" ulx="86" uly="593" lrx="456" lry="609"/>
+  <zone xml:id="z027" ulx="85" uly="610" lrx="455" lry="627"/>
+  <zone xml:id="z028" ulx="86" uly="626" lrx="457" lry="645"/>
+  <zone xml:id="z029" ulx="85" uly="648" lrx="456" lry="663"/>
+  <zone xml:id="z030" ulx="87" uly="666" lrx="460" lry="682"/>
+  <zone xml:id="z031" ulx="88" uly="686" lrx="459" lry="699"/>
+  <zone xml:id="z032" ulx="86" uly="703" lrx="459" lry="717"/>
+  <zone xml:id="z033" ulx="88" uly="719" lrx="462" lry="738"/>
+  <zone xml:id="z034" ulx="88" uly="738" lrx="459" lry="752"/>
+  <zone xml:id="z035" ulx="84" uly="755" lrx="461" lry="769"/>
+  <zone xml:id="z036" ulx="86" uly="771" lrx="462" lry="789"/>
+  <zone xml:id="z037" ulx="87" uly="792" lrx="336" lry="806"/>
+  <zone xml:id="z038" ulx="114" uly="824" lrx="461" lry="841"/>
+  <zone xml:id="z039" ulx="86" uly="843" lrx="463" lry="861"/>
+  <zone xml:id="z040" ulx="86" uly="862" lrx="462" lry="878"/>
+  <zone xml:id="z041" ulx="87" uly="880" lrx="461" lry="894"/>
+  <zone xml:id="z042" ulx="85" uly="897" lrx="460" lry="912"/>
+  <zone xml:id="z043" ulx="86" uly="914" lrx="461" lry="931"/>
+  <zone xml:id="z044" ulx="84" uly="934" lrx="466" lry="952"/>
+  <zone xml:id="z045" ulx="85" uly="955" lrx="459" lry="968"/>
+  <zone xml:id="z046" ulx="85" uly="968" lrx="215" lry="984"/>
+  <zone xml:id="z047" ulx="115" uly="987" lrx="459" lry="1002"/>
+  <zone xml:id="z048" ulx="85" uly="1004" lrx="458" lry="1021"/>
+  <zone xml:id="z049" ulx="85" uly="1025" lrx="461" lry="1036"/>
+  <zone xml:id="z050" ulx="86" uly="1041" lrx="459" lry="1054"/>
+  <zone xml:id="z051" ulx="87" uly="1060" lrx="463" lry="1074"/>
+  <zone xml:id="z052" ulx="89" uly="1076" lrx="457" lry="1091"/>
+  <zone xml:id="z053" ulx="88" uly="1094" lrx="461" lry="1108"/>
+  <zone xml:id="z054" ulx="87" uly="1112" lrx="463" lry="1125"/>
+  <zone xml:id="z055" ulx="88" uly="1128" lrx="462" lry="1144"/>
+  <zone xml:id="z056" ulx="89" uly="1148" lrx="462" lry="1162"/>
+  <zone xml:id="z057" ulx="89" uly="1166" lrx="461" lry="1178"/>
+  <zone xml:id="z058" ulx="88" uly="1184" lrx="462" lry="1199"/>
+  <zone xml:id="z059" ulx="89" uly="1204" lrx="464" lry="1216"/>
+  <zone xml:id="z060" ulx="89" uly="1217" lrx="463" lry="1233"/>
+  <zone xml:id="z061" ulx="506" uly="73" lrx="879" lry="95"/>
+  <zone xml:id="z062" ulx="506" uly="97" lrx="880" lry="113"/>
+  <zone xml:id="z063" ulx="507" uly="114" lrx="881" lry="129"/>
+  <zone xml:id="z064" ulx="506" uly="129" lrx="880" lry="145"/>
+  <zone xml:id="z065" ulx="507" uly="146" lrx="879" lry="164"/>
+  <zone xml:id="z066" ulx="505" uly="163" lrx="862" lry="185"/>
+  <zone xml:id="z067" ulx="531" uly="197" lrx="883" lry="218"/>
+  <zone xml:id="z068" ulx="503" uly="221" lrx="878" lry="238"/>
+  <zone xml:id="z069" ulx="504" uly="240" lrx="881" lry="254"/>
+  <zone xml:id="z070" ulx="505" uly="256" lrx="881" lry="274"/>
+  <zone xml:id="z071" ulx="506" uly="276" lrx="877" lry="290"/>
+  <zone xml:id="z072" ulx="505" uly="291" lrx="879" lry="308"/>
+  <zone xml:id="z073" ulx="504" uly="307" lrx="736" lry="325"/>
+  <zone xml:id="z074" ulx="533" uly="328" lrx="880" lry="343"/>
+  <zone xml:id="z075" ulx="503" uly="343" lrx="879" lry="362"/>
+  <zone xml:id="z076" ulx="504" uly="362" lrx="881" lry="381"/>
+  <zone xml:id="z077" ulx="502" uly="381" lrx="878" lry="399"/>
+  <zone xml:id="z078" ulx="502" uly="399" lrx="646" lry="415"/>
+  <zone xml:id="z079" ulx="532" uly="435" lrx="877" lry="451"/>
+  <zone xml:id="z080" ulx="504" uly="452" lrx="877" lry="470"/>
+  <zone xml:id="z081" ulx="504" uly="470" lrx="879" lry="487"/>
+  <zone xml:id="z082" ulx="504" uly="488" lrx="879" lry="504"/>
+  <zone xml:id="z083" ulx="503" uly="506" lrx="879" lry="525"/>
+  <zone xml:id="z084" ulx="502" uly="528" lrx="878" lry="540"/>
+  <zone xml:id="z085" ulx="500" uly="544" lrx="880" lry="560"/>
+  <zone xml:id="z086" ulx="503" uly="560" lrx="876" lry="577"/>
+  <zone xml:id="z087" ulx="505" uly="579" lrx="879" lry="594"/>
+  <zone xml:id="z088" ulx="502" uly="595" lrx="878" lry="613"/>
+  <zone xml:id="z089" ulx="502" uly="614" lrx="876" lry="629"/>
+  <zone xml:id="z090" ulx="501" uly="630" lrx="876" lry="649"/>
+  <zone xml:id="z091" ulx="501" uly="650" lrx="877" lry="668"/>
+  <zone xml:id="z092" ulx="503" uly="670" lrx="876" lry="684"/>
+  <zone xml:id="z093" ulx="505" uly="687" lrx="876" lry="699"/>
+  <zone xml:id="z094" ulx="505" uly="697" lrx="877" lry="714"/>
+  <zone xml:id="z095" ulx="506" uly="714" lrx="880" lry="727"/>
+  <zone xml:id="z096" ulx="507" uly="727" lrx="879" lry="741"/>
+  <zone xml:id="z097" ulx="506" uly="743" lrx="876" lry="755"/>
+  <zone xml:id="z098" ulx="506" uly="756" lrx="878" lry="770"/>
+  <zone xml:id="z099" ulx="508" uly="769" lrx="879" lry="784"/>
+  <zone xml:id="z100" ulx="506" uly="783" lrx="695" lry="797"/>
+  <zone xml:id="z101" ulx="532" uly="820" lrx="878" lry="836"/>
+  <zone xml:id="z102" ulx="504" uly="834" lrx="876" lry="851"/>
+  <zone xml:id="z103" ulx="505" uly="853" lrx="876" lry="864"/>
+  <zone xml:id="z104" ulx="505" uly="867" lrx="874" lry="879"/>
+  <zone xml:id="z105" ulx="505" uly="879" lrx="879" lry="895"/>
+  <zone xml:id="z106" ulx="504" uly="895" lrx="877" lry="906"/>
+  <zone xml:id="z107" ulx="505" uly="907" lrx="880" lry="918"/>
+  <zone xml:id="z108" ulx="507" uly="919" lrx="878" lry="934"/>
+  <zone xml:id="z109" ulx="504" uly="936" lrx="881" lry="951"/>
+  <zone xml:id="z110" ulx="505" uly="951" lrx="878" lry="966"/>
+  <zone xml:id="z111" ulx="511" uly="969" lrx="876" lry="979"/>
+  <zone xml:id="z112" ulx="502" uly="979" lrx="881" lry="992"/>
+  <zone xml:id="z113" ulx="503" uly="995" lrx="881" lry="1006"/>
+  <zone xml:id="z114" ulx="503" uly="1011" lrx="880" lry="1021"/>
+  <zone xml:id="z115" ulx="504" uly="1022" lrx="880" lry="1035"/>
+  <zone xml:id="z116" ulx="505" uly="1035" lrx="885" lry="1046"/>
+  <zone xml:id="z117" ulx="504" uly="1050" lrx="880" lry="1062"/>
+  <zone xml:id="z118" ulx="532" uly="1063" lrx="692" lry="1082"/>
+  <zone xml:id="z119" ulx="816" uly="1077" lrx="877" lry="1096"/>
+  <zone xml:id="z120" ulx="245" uly="138" lrx="309" lry="144"/>
+  <zone xml:id="z121" ulx="263" uly="470" lrx="288" lry="485"/>
+  <zone xml:id="z122" ulx="265" uly="807" lrx="284" lry="821"/>
+  <zone xml:id="z123" ulx="687" uly="189" lrx="702" lry="203"/>
+  <zone xml:id="z124" ulx="678" uly="419" lrx="696" lry="434"/>
+  <zone xml:id="z125" ulx="678" uly="804" lrx="694" lry="815"/>
+
+</surface>
+
+    </facsimile>
+
+    
+    
+  <text>
+    <body>
+      <pb xml:id="Farfalla_1876_0_1_7_54" facs="#s1"/>
+        <div type="intestazione">
+            <head type="main" rend="uppercase" facs="#z001">ALLA RISCOSSA</head>
+            <head type="subtitle" rend="uppercase" facs="#z002">(Elucubrazione di Bruco)</head>
+            <metamark function="sectionDivider" facs="#z120">—</metamark>
+         </div> 
+         <cb n="1" xml:id="col_1-p.54"/>  
+         <div type="text">
+            <p xml:id="p_1_bruco" rend="first-line-indented">
+               <lb facs="#z003"/>Lettrici! — <persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — il Mentore della <hi rend="italic">Farfalla</hi>
+               <lb facs="#z004"/>— garbato e gentile sempre — sempre generoso —
+               <lb facs="#z005"/>ha sciorinato al pubblico i miei cenci, nasconden-
+               <lb facs="#z006" break="no"/>done — con grazia particolare — gli strappi troppo
+               <lb facs="#z007"/>visibili, e tessendo con fina <foreign xml:lang="fr" rend="italic">verve</foreign> il bozzetto del
+               <lb facs="#z008"/>mio povero io!...
+            </p>
+            <p xml:id="p_2_bruco" rend="first-line-indented">
+               <lb facs="#z009"/>Troppi elogi! — troppa generosità — troppa <foreign xml:lang="fr" rend="italic">re-
+               <lb facs="#z010" break="no"/>clame</foreign> per un miserabile <persName type="pseudonym" ref="coverlessListPerson.xml#Bruco">Bruco</persName>! Più che l'amico io
+               <lb facs="#z011"/>credo abbia parlato in <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Nemo">lui</rs> l'animo altamente nobile
+               <lb facs="#z012"/>— il cuore tenero e sensibile del collega... farfal-
+               <lb facs="#z013" break="no"/>lino... A sua volta ha caricato le tinte della sua
+               <lb facs="#z014"/>tavolozza... Non monta! A differenza della rana d'<persName type="real" ref="coverlessListPerson.xml#Esopo">E-
+               <lb facs="#z015"/>sopo</persName>, l'oscuro <persName type="pseudonym" ref="coverlessListPerson.xml#Bruco">Bruco</persName> troppo conscio del suo nulla,
+               <lb facs="#z016"/>rimarrà sempre accasciato nel suo modesto cantuc-
+               <lb facs="#z017" break="no"/>cio, nè scoppierà di vanagloria — chè l'aura propi-
+               <lb facs="#z018"/>zia agli ingegni eletti, sfiora appena il suo modesto
+               <lb facs="#z019"/>involucro.
+            </p>
+            <metamark function="sectionDivider" facs="#z121">*</metamark>
+            <p xml:id="p_3_bruco" rend="first-line-indented">
+               <lb facs="#z020"/>Ma poichè ogni medaglia ha il suo rovescio —
+               <lb facs="#z021"/>così <persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — giudicando alla stregua delle sue a-
+               <lb facs="#z022" break="no"/>spirazioni — dei suoi sentimenti — ha toccato con
+               <lb facs="#z023"/>grazia farfallina la corda sensibile dello psicologo
+               <lb facs="#z024"/><persName type="pseudonym" ref="coverlessListPerson.xml#Bruco">Bruco</persName>. <rs type="person" ref="coverlessListPerson.xml#Nemo">Ei</rs> mi ha eretto a paladino (pardon! <persName type="pseudonym" ref="coverlessListPerson.xml#Bruco">Bruco</persName>
+               <lb facs="#z025"/>son <rs type="person" subtype="pseudonym" ref="coverlessListPerson.xml#Bruco">io</rs>!) delle <hi rend="italic"><foreign xml:lang="fr">grisettes</foreign></hi> passate — presenti e future.
+               <lb facs="#z026"/>— <rs type="person" ref="coverlessListPerson.xml#Nemo">Ei</rs> non sa capacitarsi com'<rs type="person" subtype="pseudonym" ref="coverlessListPerson.xml#Bruco">io</rs> m'interessi così vi-
+               <lb facs="#z027" break="no"/>vamente della sorte di codeste <foreign xml:lang="fr" rend="italic">lorettes</foreign> di cui, volon-
+               <lb facs="#z028" break="no"/>tariamente, mi costituii difensore. <rs type="person" ref="coverlessListPerson.xml#Nemo">Egli</rs> meraviglia,
+               <lb facs="#z029"/>quasi, che si possa sprecare ranno e sapone per
+               <lb facs="#z030"/>migliorare la povera e sgraziata classe femminea
+               <lb facs="#z031"/>che attraversa la primavera di una vita agiata o
+               <lb facs="#z032"/>convulsa tra le strette del bisogno e gli ardori
+               <lb facs="#z033"/>della gioventù — tra le lotte dello spirito e del cuore,
+               <lb facs="#z034"/>la prepotenza del senso — ondeggiante sempre fra
+               <lb facs="#z035"/>il vizio e la virtù — fra l'eroismo del sacrificio e
+               <lb facs="#z036"/>la infamia di chi mercanteggia l'onore per campare
+               <lb facs="#z037"/>una esistenza grama e travagliata.
+            </p>
+            <metamark function="sectionDivider" facs="#z122">*</metamark>
+            <p xml:id="p_4_bruco" rend="first-line-indented">
+               <lb facs="#z038"/>Bello è il parlare di virtù — d'onore — d'inno-
+               <lb facs="#z039" break="no"/>cenza — di candore — della donna cresciuta fra gli
+               <lb facs="#z040"/>agì di ricco casato, e alla quale fortuna fu ognora
+               <lb facs="#z041"/>prodiga dei suoi caldi baci. È bella — e facil cosa —
+               <lb facs="#z042"/>piana — indiscutibile — naturale! La potenza dell'oro
+               <lb facs="#z043"/>compra le gemme di ogni più bella virtù!... Ma <rs type="person" subtype="pseudonym" ref="coverlessListPerson.xml#Bruco">io</rs>
+               <lb facs="#z044"/>vorrei vederti o <persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — ficcare lo sguardo nella
+               <lb facs="#z045"/>miserabile stamberga di un operaio, di un popolano,
+               <lb facs="#z046"/>di un diseredato.
+            </p>
+            <p xml:id="p_5_bruco" rend="first-line-indented">
+               <lb facs="#z047"/>Là — una nidiata di figli, chiede, con straziante
+               <lb facs="#z048"/>voce, pane al genitore cui le fatiche e gli stenti
+               <lb facs="#z049"/>han crudelmente sferzato logorandone l'esistenza.
+               <lb facs="#z050"/>Quà — un <unclear resp="#NFB" cert="high">vecchio</unclear> decrepito, dagli occhi sinistra-
+               <lb facs="#z051" break="no"/>mente infossati che tradiscono i patimenti inenarra-
+               <lb facs="#z052" break="no"/>bili — lunghi — eterni, di una vita squallida e tetra.
+               <lb facs="#z053"/>— Ovunque fanciulle dal volto affilato e scialbo —
+               <lb facs="#z054"/>curve sui bianchi lini dei ricchi, aggucchiano di
+               <lb facs="#z055"/>speratamente per trarre dal diuturno lavoro il tozzo
+               <lb facs="#z056"/>che sfamerà forse un'intera famiglia. . . . Ma
+               <lb facs="#z057"/>queste miserabili aggucchiatrici ponno elleno durare
+               <lb facs="#z058"/>lungamente quella tisica vita? La voce prepotente
+               <lb facs="#z059"/>che grida alla conservazione della esistenza non sof-
+               <lb facs="#z060" break="no"/>focherà forse quella dell'abnegazione e del sacrifizio?
+               <cb n="2" xml:id="col_2-p.54"/>
+               <lb facs="#z061"/>Si nega una adeguata mercede al lavoro onesto,
+               <lb facs="#z062"/>continuo, santo. Orbene! Gli è allora che uno sti-
+               <lb facs="#z063" break="no"/>molo terribile, fatale — il bisogno — le trae a mer-
+               <lb facs="#z064" break="no"/>canteggiare l'onore. È questione di un primo passo
+               <lb facs="#z065"/>e l'oro pioverà nelle loro tasche... La miserabile fa-
+               <lb facs="#z066" break="no"/>miglia potrà allora sfamarsi! Ma a qual prezzo!!
+            </p>
+            <metamark function="sectionDivider" facs="#z123">*</metamark>
+            <p xml:id="p_6_bruco" rend="first-line-indented">
+               <lb facs="#z067"/>Via! Che c'è poi di male?... Ah è un male il
+               <lb facs="#z068"/>sollevarsi dalla miseria e dal delitto dopo di
+               <lb facs="#z069"/>aver consumati tutti i mezzi leciti e onesti per
+               <lb facs="#z070"/>sottrarsi all'una e all'altro?.. Ah è un male il
+               <lb facs="#z071"/>prostituirsi per torre alla infamia un padre logoro
+               <lb facs="#z072"/>dagli anni e dalle fatiche — disperato — deciso a
+               <lb facs="#z073"/>tutto! Ah è un'infamia cotesta?
+            </p>
+            <p xml:id="p_7_bruco" rend="first-line-indented">
+               <lb facs="#z074"/>Suvvia chiedetelo alle migliaia di infelici che si
+               <lb facs="#z075"/>buttarono a perdicapo sulla via della prostituzione
+               <lb facs="#z076"/>— e poi ditemi se la fatale necessità che tragga la
+               <lb facs="#z077"/>donna a mercare il proprio onore — può realmente
+               <lb facs="#z078"/>dirsi un'infamia!..
+            </p>
+            <metamark function="sectionDivider" facs="#z124">*</metamark>
+            <p xml:id="p_8_bruco" rend="first-line-indented">
+               <lb facs="#z079" break="no"/>Così ragiona la miseria e la disperazione — A-
+               <lb facs="#z080"/>maro e straziante ragionamento, codesto, che vi
+               <lb facs="#z081"/>strappa un grido di dolore e di protesta e che vi
+               <lb facs="#z082"/>fa seriamente pensare alla pur troppo accentuata
+               <lb facs="#z083"/>disparità delle sociali posizioni... Da una parte agì
+               <lb facs="#z084"/>— oro — onori — ricchezze: dall'altra — stento —
+               <lb facs="#z085"/>orpello — disonore — miseria! — Di chi la colpa?
+               <lb facs="#z086"/>Quali i mezzi per scemare la enormezza di tante
+               <lb facs="#z087"/>disparità di fortune? Mio caro <persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — il male è
+               <lb facs="#z088"/>nell'<hi rend="italic">ordine</hi> stesso delle cose in questo basso mondo.
+               <lb facs="#z089"/>Nè economisti — nè giureconsulti — nè filan-
+               <lb facs="#z090" break="no"/>tropi — nè moralisti — potranno additarci com'ei
+               <lb facs="#z091"/>si possa svellere. — Anzi la prostituzione estende
+               <lb facs="#z092"/>ogni giorno più i suoi confini. I bisogni crescono
+               <lb facs="#z093"/>in evidente sproporzione coi mezzi atti a soddisfarli
+               <lb facs="#z094"/>e nelle classi plebee, la prostituzione aumenta spa-
+               <lb facs="#z095" break="no"/>ventevolmente. La dura necessità trascina la donna a
+               <lb facs="#z096"/>prostituirsi.. Quante vittime — quanti poveri fiori
+               <lb facs="#z097"/>pieni ieri di bellezza e di vita chineranno oggi gli
+               <lb facs="#z098"/>smorti petali sullo stelo avvizzito.. domani — buttati
+               <lb facs="#z099"/>con ribrezzo nel fango<gap reason="lost" unit="char" extent="unknown" cert="medium"/> nel fango si confonderanno...
+               <lb facs="#z100"/>È la ben orribile cosa....
+            </p>
+            <metamark function="sectionDivider" facs="#z125">*</metamark>
+            <p xml:id="p_9_bruco" rend="first-line-indented">
+               <lb facs="#z0101"/><rs type="person" ref="coverlessListPerson.xml#Nemo">Tu</rs> — o <persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — avrai gridato alla <hi rend="italic">pomposa</hi> e
+               <lb facs="#z102"/><hi rend="italic">prolissa</hi> divagazione mia! Gli è che — pur non fa-
+               <lb facs="#z103"/>cendo strazio di <hi rend="italic">sostantivi</hi> — dei quali mi gridi
+               <lb facs="#z104"/>maniaco — ho invece troppo rapidamente tentato
+               <lb facs="#z105"/>mostrarti che un sentimento di simpatia mi lega
+               <lb facs="#z106"/>alle infelici che <rs type="person" ref="coverlessListPerson.xml#Nemo">tu</rs> scherzosamente chiami coi nomi-
+               <lb facs="#z107" break="no"/>gnoli di <foreign xml:lang="fr" rend="italic">grisettes</foreign> — di <foreign xml:lang="fr" rend="italic">cocottes</foreign> — di <foreign xml:lang="fr" rend="italic">lorettes</foreign>... No!
+               <lb facs="#z108"/>Le tinte più scure — più sinistre — più <unclear resp="#NFB" cert="high">cupe</unclear> — non
+               <lb facs="#z109"/>ritrarranno mai al loro squallido vero — il triste
+               <lb facs="#z110"/><unclear resp="#NFB" cert="high">quadro</unclear> delle miserie umane. — Gli è che <rs type="person" subtype="pseudonym" ref="coverlessListPerson.xml#Bruco">io</rs> — o
+               <lb facs="#z111"/><persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — altro non potendo — ho però sempre una
+               <lb facs="#z112"/>parola di compianto per le derelitte che la società
+               <lb facs="#z113"/>ripudia — schiaccia e deride! Compiangerle è poca
+               <lb facs="#z114"/>cosa! mi dirai <rs type="person" ref="coverlessListPerson.xml#Nemo">tu</rs>. — Compiangerle è già molto —
+               <lb facs="#z115"/>quando i più — cinicamente sprezzanti — assistono
+               <lb facs="#z116"/>indifferenti allo svolgersi — sulle scene del mondo
+               <lb facs="#z117"/>civile — della gran tesi sociale.. <hi rend="italic">La prostituzione!</hi>
+               <lb facs="#z118"/><persName type="person" ref="coverlessListPerson.xml#Nemo">Nemo</persName> — arrivederci!
+            </p>
+         </div>
+         <div type="closer" facs="#z119">
+            <signed>
+               <persName type="real" ref="coverlessListPerson.xml#Bruco">Bruco</persName>
+            </signed>
+         </div>
+    </body>
+  </text>
+  </TEI>
+  <TEI>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Il poeta romantico</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+            </edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                  <analytic>
+                     <title level="a">Il poeta romantico</title>
+                     <author ref="coverlessListPerson.xml#fernandoFontana">Fernando Fontana</author>
+                  </analytic>
+                  <monogr>
+                     <title level="j" ref="#farfalla">La Farfalla</title>
+                     <imprint>
+                        <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                        <date when="1876">1876</date>
+                     </imprint>
+                     <biblScope unit="volume">2</biblScope>
+                     <biblScope unit="issue">7</biblScope>
+                     <biblScope unit="page">49-50</biblScope>
+                  </monogr>
+               </biblStruct>
+            </listBibl>
+            
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>Codifica realizzata come progetto di esame per l'esame di codifica di testi.</p>
+        </projectDesc>
+        <editorialDecl>
+           <hyphenation>
+              <p>Si è scelto di mantenere i trattini di marcatura degli "a capo" in fine riga, in favore di una resa più fedele alla fonte primaria, e per una visualizzazione più corretta in html</p>
+           </hyphenation>
+           <normalization>
+              <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di
+                 esplicitarne la semantica con l'uso del tag corrispondente.</p>
+           </normalization>
+           <punctuation>
+              <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata
+                 usando il carattere corrispondente.</p>
+           </punctuation>
+           <quotation>
+              <p>Tutti i marcatori di discorso diretto sono stati mantenuti.</p>
+              <p>Si è scelto di usare il <tag>said</tag> per le occorrenze di discorso diretto, sia in caso di prosa che in caso di poesia</p>
+           </quotation>
+           <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+           <interpretation>
+                  <p>Si è scelto di indicare con <tag>unclear</tag> le occorrenze di elementi poco chiari/assenti sulla fonte primaria, quali lettere illeggibili e parole incomplete. All'interno del <tag>unclear</tag> è indicata la parola completa/il carattere mancante.</p>
+            </interpretation>
+        </editorialDecl>
+            <metDecl type="rhyme">
+               <p>Si è scelto di indicare gli schemi rimici attraverso notazione standard, assegnando ad ogni verso una lettera e dividendo gruppi di versi/rime attraverso il carattere '-'</p>
+            </metDecl>
+     </encodingDesc>
+     <profileDesc>
+      <textClass>
+           <keywords>
+              <term type="text" subtype="cronaca_letteraria">Articolo in rivista</term>
+           </keywords>
+			<keywords scheme="#ListTaxonomy">
+              <term type="themes" ref="coverlessTassonomia.xml#poesiaRomantica">Poesia romantica</term>
+              <term type="themes" ref="coverlessTassonomia.xml#romanticismo">Romanticismo</term>
+           </keywords>
+        </textClass>
+        <creation>
+           <placeName ref="coverlessListPlace.xml#CA">Bientina</placeName>
+           <date when="27-07-2026">27 Luglio 2026</date>
+        </creation>
+        <abstract>
+<p>In questo articolo, Fernando Fontana propone una descrizione del poeta romantico e della sua poesia, con uno spirito ironico e satirico sul tema. Partendo da caratteri generali, si sofferma poi sulle proprietà metriche e compositive, dando infine un esempio, sempre all'insegna della satira, di componimento romantico.</p></abstract>
+        <langUsage>
+           <language ident="it">Italiano</language>
+           <language ident="fr">Francese</language>
+        </langUsage>
+     </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface xml:id="s2">
+  <graphic xml:id="g2" url="Farfalla_1876_0_2_7_49.png" width="892px" height="1334px"/>
+
+  <zone xml:id="z126" ulx="99" uly="511" lrx="380" lry="534"/>
+  <zone xml:id="z127" ulx="206" uly="538" lrx="278" lry="550"/>
+  <zone xml:id="z128" ulx="81" uly="558" lrx="409" lry="583"/>
+  <zone xml:id="z129" ulx="66" uly="580" lrx="409" lry="595"/>
+  <zone xml:id="z130" ulx="66" uly="596" lrx="409" lry="614"/>
+  <zone xml:id="z131" ulx="66" uly="611" lrx="202" lry="630"/>
+  <zone xml:id="z132" ulx="88" uly="629" lrx="409" lry="646"/>
+  <zone xml:id="z133" ulx="66" uly="642" lrx="279" lry="663"/>
+  <zone xml:id="z134" ulx="88" uly="660" lrx="406" lry="681"/>
+  <zone xml:id="z135" ulx="68" uly="677" lrx="407" lry="697"/>
+  <zone xml:id="z136" ulx="68" uly="695" lrx="406" lry="710"/>
+  <zone xml:id="z137" ulx="68" uly="710" lrx="410" lry="729"/>
+  <zone xml:id="z138" ulx="68" uly="726" lrx="142" lry="741"/>
+  <zone xml:id="z139" ulx="88" uly="743" lrx="410" lry="761"/>
+  <zone xml:id="z140" ulx="65" uly="758" lrx="409" lry="775"/>
+  <zone xml:id="z141" ulx="68" uly="775" lrx="410" lry="793"/>
+  <zone xml:id="z142" ulx="66" uly="793" lrx="409" lry="809"/>
+  <zone xml:id="z143" ulx="66" uly="808" lrx="322" lry="824"/>
+  <zone xml:id="z144" ulx="87" uly="821" lrx="406" lry="842"/>
+  <zone xml:id="z145" ulx="67" uly="838" lrx="409" lry="856"/>
+  <zone xml:id="z146" ulx="68" uly="856" lrx="407" lry="871"/>
+  <zone xml:id="z147" ulx="66" uly="874" lrx="184" lry="889"/>
+  <zone xml:id="z148" ulx="86" uly="887" lrx="410" lry="908"/>
+  <zone xml:id="z149" ulx="63" uly="906" lrx="408" lry="922"/>
+  <zone xml:id="z150" ulx="67" uly="922" lrx="408" lry="940"/>
+  <zone xml:id="z151" ulx="68" uly="940" lrx="408" lry="957"/>
+  <zone xml:id="z152" ulx="67" uly="957" lrx="406" lry="972"/>
+  <zone xml:id="z153" ulx="64" uly="971" lrx="405" lry="986"/>
+  <zone xml:id="z154" ulx="63" uly="986" lrx="407" lry="1005"/>
+  <zone xml:id="z155" ulx="68" uly="1001" lrx="372" lry="1019"/>
+  <zone xml:id="z156" ulx="87" uly="1018" lrx="407" lry="1035"/>
+  <zone xml:id="z157" ulx="63" uly="1036" lrx="271" lry="1051"/>
+  <zone xml:id="z158" ulx="226" uly="1069" lrx="244" lry="1082"/>
+  <zone xml:id="z159" ulx="79" uly="1089" lrx="410" lry="1110"/>
+  <zone xml:id="z160" ulx="61" uly="1107" lrx="409" lry="1128"/>
+  <zone xml:id="z161" ulx="68" uly="1124" lrx="405" lry="1141"/>
+  <zone xml:id="z162" ulx="64" uly="1142" lrx="408" lry="1160"/>
+  <zone xml:id="z163" ulx="66" uly="1158" lrx="248" lry="1174"/>
+  <zone xml:id="z164" ulx="464" uly="454" lrx="793" lry="474"/>
+  <zone xml:id="z165" ulx="442" uly="471" lrx="797" lry="494"/>
+  <zone xml:id="z166" ulx="448" uly="489" lrx="792" lry="506"/>
+  <zone xml:id="z167" ulx="449" uly="504" lrx="791" lry="524"/>
+  <zone xml:id="z168" ulx="451" uly="524" lrx="789" lry="539"/>
+  <zone xml:id="z169" ulx="452" uly="537" lrx="790" lry="555"/>
+  <zone xml:id="z170" ulx="450" uly="553" lrx="792" lry="572"/>
+  <zone xml:id="z171" ulx="449" uly="571" lrx="792" lry="588"/>
+  <zone xml:id="z172" ulx="445" uly="586" lrx="788" lry="600"/>
+  <zone xml:id="z173" ulx="452" uly="599" lrx="791" lry="619"/>
+  <zone xml:id="z174" ulx="446" uly="617" lrx="790" lry="636"/>
+  <zone xml:id="z175" ulx="448" uly="636" lrx="792" lry="653"/>
+  <zone xml:id="z176" ulx="449" uly="652" lrx="665" lry="666"/>
+  <zone xml:id="z177" ulx="468" uly="666" lrx="786" lry="686"/>
+  <zone xml:id="z178" ulx="443" uly="683" lrx="789" lry="701"/>
+  <zone xml:id="z179" ulx="443" uly="700" lrx="734" lry="720"/>
+  <zone xml:id="z180" ulx="466" uly="715" lrx="789" lry="734"/>
+  <zone xml:id="z181" ulx="443" uly="731" lrx="787" lry="750"/>
+  <zone xml:id="z182" ulx="443" uly="751" lrx="791" lry="765"/>
+  <zone xml:id="z183" ulx="444" uly="765" lrx="560" lry="783"/>
+  <zone xml:id="z184" ulx="464" uly="781" lrx="793" lry="799"/>
+  <zone xml:id="z185" ulx="441" uly="796" lrx="790" lry="817"/>
+  <zone xml:id="z186" ulx="441" uly="813" lrx="611" lry="830"/>
+  <zone xml:id="z187" ulx="464" uly="832" lrx="527" lry="851"/>
+  <zone xml:id="z188" ulx="477" uly="859" lrx="631" lry="875"/>
+  <zone xml:id="z189" ulx="504" uly="875" lrx="667" lry="895"/>
+  <zone xml:id="z190" ulx="505" uly="894" lrx="665" lry="909"/>
+  <zone xml:id="z191" ulx="506" uly="906" lrx="682" lry="926"/>
+  <zone xml:id="z192" ulx="533" uly="923" lrx="687" lry="942"/>
+  <zone xml:id="z193" ulx="504" uly="940" lrx="679" lry="961"/>
+  <zone xml:id="z194" ulx="507" uly="954" lrx="678" lry="971"/>
+  <zone xml:id="z195" ulx="501" uly="973" lrx="660" lry="990"/>
+  <zone xml:id="z196" ulx="475" uly="1000" lrx="631" lry="1015"/>
+  <zone xml:id="z197" ulx="501" uly="1017" lrx="623" lry="1033"/>
+  <zone xml:id="z198" ulx="503" uly="1032" lrx="689" lry="1047"/>
+  <zone xml:id="z199" ulx="500" uly="1050" lrx="659" lry="1066"/>
+  <zone xml:id="z200" ulx="523" uly="1066" lrx="764" lry="1084"/>
+  <zone xml:id="z201" ulx="501" uly="1081" lrx="682" lry="1098"/>
+  <zone xml:id="z202" ulx="499" uly="1099" lrx="698" lry="1114"/>
+  <zone xml:id="z203" ulx="504" uly="1116" lrx="686" lry="1130"/>
+  <zone xml:id="z204" ulx="460" uly="1141" lrx="788" lry="1159"/>
+  <zone xml:id="z205" ulx="442" uly="1158" lrx="789" lry="1175"/>
+
+</surface>
+
+<surface xml:id="s3">
+  <graphic xml:id="g3" url="Farfalla_1876_0_2_7_50.png" width="928px" height="1330px"/>
+
+  <zone xml:id="z206" ulx="135" uly="97" lrx="484" lry="114"/>
+  <zone xml:id="z207" ulx="136" uly="114" lrx="478" lry="131"/>
+  <zone xml:id="z208" ulx="139" uly="129" lrx="202" lry="147"/>
+  <zone xml:id="z209" ulx="167" uly="153" lrx="398" lry="173"/>
+  <zone xml:id="z210" ulx="195" uly="172" lrx="356" lry="187"/>
+  <zone xml:id="z211" ulx="197" uly="189" lrx="382" lry="205"/>
+  <zone xml:id="z212" ulx="195" uly="206" lrx="371" lry="222"/>
+  <zone xml:id="z213" ulx="172" uly="218" lrx="359" lry="237"/>
+  <zone xml:id="z214" ulx="197" uly="239" lrx="366" lry="252"/>
+  <zone xml:id="z215" ulx="200" uly="248" lrx="404" lry="272"/>
+  <zone xml:id="z216" ulx="199" uly="271" lrx="409" lry="283"/>
+  <zone xml:id="z217" ulx="140" uly="291" lrx="359" lry="311"/>
+  <zone xml:id="z218" ulx="171" uly="316" lrx="360" lry="331"/>
+  <zone xml:id="z219" ulx="201" uly="330" lrx="420" lry="349"/>
+  <zone xml:id="z220" ulx="200" uly="344" lrx="427" lry="365"/>
+  <zone xml:id="z221" ulx="198" uly="365" lrx="422" lry="379"/>
+  <zone xml:id="z222" ulx="173" uly="378" lrx="426" lry="396"/>
+  <zone xml:id="z223" ulx="199" uly="395" lrx="256" lry="409"/>
+  <zone xml:id="z224" ulx="303" uly="416" lrx="318" lry="432"/>
+  <zone xml:id="z225" ulx="157" uly="444" lrx="488" lry="462"/>
+  <zone xml:id="z226" ulx="136" uly="463" lrx="484" lry="476"/>
+  <zone xml:id="z227" ulx="137" uly="477" lrx="483" lry="492"/>
+  <zone xml:id="z228" ulx="138" uly="493" lrx="482" lry="511"/>
+  <zone xml:id="z229" ulx="139" uly="508" lrx="271" lry="526"/>
+  <zone xml:id="z230" ulx="173" uly="531" lrx="401" lry="552"/>
+  <zone xml:id="z231" ulx="197" uly="549" lrx="395" lry="566"/>
+  <zone xml:id="z232" ulx="197" uly="566" lrx="395" lry="581"/>
+  <zone xml:id="z233" ulx="196" uly="581" lrx="437" lry="598"/>
+  <zone xml:id="z234" ulx="227" uly="597" lrx="415" lry="613"/>
+  <zone xml:id="z235" ulx="198" uly="614" lrx="387" lry="631"/>
+  <zone xml:id="z236" ulx="197" uly="630" lrx="397" lry="645"/>
+  <zone xml:id="z237" ulx="197" uly="645" lrx="384" lry="663"/>
+  <zone xml:id="z238" ulx="169" uly="665" lrx="370" lry="686"/>
+  <zone xml:id="z239" ulx="197" uly="684" lrx="433" lry="704"/>
+  <zone xml:id="z240" ulx="198" uly="703" lrx="433" lry="719"/>
+  <zone xml:id="z241" ulx="199" uly="715" lrx="407" lry="734"/>
+  <zone xml:id="z242" ulx="227" uly="733" lrx="411" lry="750"/>
+  <zone xml:id="z243" ulx="196" uly="750" lrx="390" lry="766"/>
+  <zone xml:id="z244" ulx="197" uly="766" lrx="427" lry="782"/>
+  <zone xml:id="z245" ulx="197" uly="782" lrx="442" lry="799"/>
+  <zone xml:id="z246" ulx="305" uly="812" lrx="317" lry="824"/>
+  <zone xml:id="z247" ulx="155" uly="835" lrx="485" lry="853"/>
+  <zone xml:id="z248" ulx="134" uly="853" lrx="488" lry="871"/>
+  <zone xml:id="z249" ulx="135" uly="871" lrx="481" lry="886"/>
+  <zone xml:id="z250" ulx="135" uly="885" lrx="485" lry="905"/>
+  <zone xml:id="z251" ulx="140" uly="905" lrx="483" lry="917"/>
+  <zone xml:id="z252" ulx="139" uly="916" lrx="362" lry="931"/>
+  <zone xml:id="z253" ulx="160" uly="933" lrx="485" lry="950"/>
+  <zone xml:id="z254" ulx="139" uly="951" lrx="485" lry="971"/>
+  <zone xml:id="z255" ulx="138" uly="968" lrx="219" lry="987"/>
+  <zone xml:id="z256" ulx="162" uly="986" lrx="483" lry="1001"/>
+  <zone xml:id="z257" ulx="139" uly="1003" lrx="307" lry="1017"/>
+  <zone xml:id="z258" ulx="159" uly="1017" lrx="275" lry="1032"/>
+  <zone xml:id="z259" ulx="158" uly="1032" lrx="482" lry="1049"/>
+  <zone xml:id="z260" ulx="136" uly="1050" lrx="482" lry="1065"/>
+  <zone xml:id="z261" ulx="138" uly="1065" lrx="251" lry="1078"/>
+  <zone xml:id="z262" ulx="147" uly="1082" lrx="297" lry="1099"/>
+  <zone xml:id="z263" ulx="242" uly="1102" lrx="382" lry="1119"/>
+  <zone xml:id="z264" ulx="241" uly="1121" lrx="342" lry="1138"/>
+  <zone xml:id="z265" ulx="242" uly="1138" lrx="368" lry="1155"/>
+  <zone xml:id="z266" ulx="245" uly="1156" lrx="355" lry="1169"/>
+  <zone xml:id="z267" ulx="613" uly="102" lrx="722" lry="115"/>
+  <zone xml:id="z268" ulx="618" uly="118" lrx="727" lry="130"/>
+  <zone xml:id="z269" ulx="618" uly="135" lrx="729" lry="149"/>
+  <zone xml:id="z270" ulx="617" uly="149" lrx="754" lry="163"/>
+  <zone xml:id="z271" ulx="618" uly="165" lrx="713" lry="181"/>
+  <zone xml:id="z272" ulx="618" uly="181" lrx="738" lry="203"/>
+  <zone xml:id="z273" ulx="532" uly="202" lrx="858" lry="224"/>
+  <zone xml:id="z274" ulx="514" uly="222" lrx="852" lry="236"/>
+  <zone xml:id="z275" ulx="515" uly="237" lrx="856" lry="253"/>
+  <zone xml:id="z276" ulx="516" uly="251" lrx="853" lry="269"/>
+  <zone xml:id="z277" ulx="514" uly="273" lrx="855" lry="285"/>
+  <zone xml:id="z278" ulx="511" uly="284" lrx="853" lry="304"/>
+  <zone xml:id="z279" ulx="515" uly="305" lrx="852" lry="319"/>
+  <zone xml:id="z280" ulx="512" uly="321" lrx="678" lry="332"/>
+  <zone xml:id="z281" ulx="533" uly="336" lrx="629" lry="350"/>
+  <zone xml:id="z282" ulx="614" uly="356" lrx="724" lry="371"/>
+  <zone xml:id="z283" ulx="641" uly="372" lrx="731" lry="389"/>
+  <zone xml:id="z284" ulx="641" uly="389" lrx="781" lry="405"/>
+  <zone xml:id="z285" ulx="639" uly="406" lrx="742" lry="421"/>
+  <zone xml:id="z286" ulx="640" uly="418" lrx="749" lry="438"/>
+  <zone xml:id="z287" ulx="533" uly="477" lrx="858" lry="494"/>
+  <zone xml:id="z288" ulx="511" uly="495" lrx="858" lry="507"/>
+  <zone xml:id="z289" ulx="516" uly="510" lrx="860" lry="526"/>
+  <zone xml:id="z290" ulx="518" uly="527" lrx="860" lry="545"/>
+  <zone xml:id="z291" ulx="517" uly="542" lrx="824" lry="557"/>
+  <zone xml:id="z292" ulx="591" uly="563" lrx="716" lry="577"/>
+  <zone xml:id="z293" ulx="617" uly="580" lrx="733" lry="597"/>
+  <zone xml:id="z294" ulx="619" uly="597" lrx="734" lry="613"/>
+  <zone xml:id="z295" ulx="621" uly="615" lrx="734" lry="630"/>
+  <zone xml:id="z296" ulx="621" uly="629" lrx="747" lry="648"/>
+  <zone xml:id="z297" ulx="646" uly="642" lrx="778" lry="661"/>
+  <zone xml:id="z298" ulx="623" uly="661" lrx="749" lry="681"/>
+  <zone xml:id="z299" ulx="625" uly="678" lrx="733" lry="689"/>
+  <zone xml:id="z300" ulx="621" uly="696" lrx="727" lry="710"/>
+  <zone xml:id="z301" ulx="618" uly="712" lrx="712" lry="726"/>
+  <zone xml:id="z302" ulx="533" uly="765" lrx="859" lry="783"/>
+  <zone xml:id="z303" ulx="513" uly="781" lrx="856" lry="799"/>
+  <zone xml:id="z304" ulx="517" uly="801" lrx="858" lry="814"/>
+  <zone xml:id="z305" ulx="514" uly="817" lrx="859" lry="832"/>
+  <zone xml:id="z306" ulx="513" uly="832" lrx="856" lry="847"/>
+  <zone xml:id="z307" ulx="515" uly="849" lrx="860" lry="866"/>
+  <zone xml:id="z308" ulx="514" uly="864" lrx="711" lry="883"/>
+  <zone xml:id="z309" ulx="533" uly="879" lrx="684" lry="897"/>
+  <zone xml:id="z310" ulx="533" uly="934" lrx="858" lry="951"/>
+  <zone xml:id="z311" ulx="517" uly="953" lrx="668" lry="969"/>
+  <zone xml:id="z312" ulx="566" uly="969" lrx="753" lry="983"/>
+  <zone xml:id="z313" ulx="584" uly="985" lrx="751" lry="1003"/>
+  <zone xml:id="z314" ulx="589" uly="1002" lrx="724" lry="1012"/>
+  <zone xml:id="z315" ulx="589" uly="1017" lrx="742" lry="1032"/>
+  <zone xml:id="z316" ulx="621" uly="1030" lrx="784" lry="1046"/>
+  <zone xml:id="z317" ulx="588" uly="1047" lrx="781" lry="1067"/>
+  <zone xml:id="z318" ulx="588" uly="1069" lrx="735" lry="1082"/>
+  <zone xml:id="z319" ulx="591" uly="1082" lrx="736" lry="1102"/>
+  <zone xml:id="z320" ulx="531" uly="1100" lrx="630" lry="1118"/>
+  <zone xml:id="z321" ulx="622" uly="1127" lrx="851" lry="1145"/>
+  <zone xml:id="z322" ulx="673" uly="451" lrx="697" lry="465"/>
+  <zone xml:id="z323" ulx="679" uly="740" lrx="698" lry="753"/>
+  <zone xml:id="z324" ulx="677" uly="905" lrx="694" lry="922"/>
+
+</surface>
+   </facsimile>
+   <text>
+      <body>
+         <pb xml:id="Farfalla_1876_0_2_7_49" facs="#s2"/>
+         <div type="intestazione">
+            <head type="main" rend="uppercase" facs="#z126">IL POETA ROMANTICO</head>
+            <metamark function="sectionDivider" facs="#z127">—</metamark>
+         </div>
+         <cb n="1" xml:id="col_1-p.49"/>
+         <div type="text">
+            <p xml:id="p_1_poeta" rend="first-line-indented">
+               <lb facs="#z128"/>È sognatore, ma i suoi sogni sono limitati come
+               <lb facs="#z129"/>i suoi paragoni. — Oltre la <hi rend="italic">rosa</hi>, <hi rend="italic">l'Aprile</hi>, lo <hi rend="italic">zefiro</hi>,
+               <lb facs="#z130"/>la <hi rend="italic">tomba</hi>, la <hi rend="italic">croce</hi> <choice><abbr>ecc<am>.</am></abbr> <expan resp="#NFB">ecc<ex>etera</ex></expan></choice> egli non sa trovare parole di
+               <lb facs="#z131"/>maggior sentimento.
+            </p>
+            <p xml:id="p_2_poeta" rend="first-line-indented">
+               <lb facs="#z132"/>Le sue idee si copiano, più o meno sviluppate, più
+               <lb facs="#z133"/>o meno sbiadite l'una dell'altra.
+            </p> 
+            <p xml:id="p_3_poeta" rend="first-line-indented">
+               <lb facs="#z134"/>Narra pietose istorie di amanti morti di crepa-
+               <lb facs="#z135" break="no"/>cuore, di giovinette uccise per abbaglio, dall'innamo-
+               <lb facs="#z136" break="no"/>rato, il quale, alla sua volta si uccide: narra di pel-
+               <lb facs="#z137" break="no"/>legrini gelati sulla soglia della loro bella in una notte
+               <lb facs="#z138"/>di Gennajo.
+            </p>
+            <p xml:id="p_4_poeta" rend="first-line-indented">
+               <lb facs="#z139"/>Nel suo sangue vi è una stilla delle lagrime dei
+               <lb facs="#z140"/>menestrelli errabondi delle scorse età. Le sue com-
+               <lb facs="#z141" break="no"/>posizioni sono il <hi rend="italic">delirio</hi> delle ragazze ingenue e delle
+               <lb facs="#z142"/>mamme, che non capiscono verbo, ma che le lo-
+               <lb facs="#z143" break="no"/>dano e piangono, sentendole declamare.
+            </p>
+            <p xml:id="p_5_poeta" rend="first-line-indented">
+               <lb facs="#z144"/>Anche i giovanetti, appena usciti dal collegio, le
+               <lb facs="#z145"/>leggono con avidità. In esse trovano quel non so che
+               <lb facs="#z146"/>di semplice e di piagnucoloso che ricorda la <hi rend="italic">piva</hi>
+               <lb facs="#z147"/>del Santo Natale.
+            </p>
+            <p xml:id="p_6_poeta" rend="first-line-indented">
+               <lb facs="#z148"/>Il poeta romantico si è creato un mondo a sè, nel
+               <lb facs="#z149"/>quale uomini e donne... <foreign xml:lang="fr" rend="italic">pardon</foreign>! cavalieri e dame, si
+               <lb facs="#z150"/>aggirano camuffati con abiti da coristi di teatro di
+               <lb facs="#z151"/>terz'ordine — In questi ultimi anni la specie <hi rend="italic">poeta
+                  <lb facs="#z152"/>romantico</hi> è quasi scomparsa coi gamberi. Ma ogni
+               <lb facs="#z153"/>tratto, nelle riviste letterarie di provincia e special-
+               <lb facs="#z154" break="no"/>mente nei giornali, anche politici, della Calabria, delle
+               <lb facs="#z155"/><placeName type="real" ref="coverlessListPlace.xml#Puglia">Puglie</placeName> e della <placeName type="real" ref="coverlessListPlace.xml#Calabria">Calabria</placeName>, ne fa capolino qualcuno.
+            </p>
+            <p xml:id="p_7_poeta" rend="first-line-indented">
+               <lb facs="#z156"/>Ahimè!... I poeti romantici resteranno e i gamberi
+               <lb facs="#z157"/>invece scompariranno del tutto!
+            </p>
+            <metamark function="sectionDivider" facs="#z158">*</metamark>
+            <p xml:id="p_8_poeta" rend="first-line-indented">
+               <lb facs="#z159"/>Gli amori del poeta-romantico sono sempre in
+               <lb facs="#z160"/>versi <hi rend="italic">ottonari</hi> le fughe in <hi rend="italic">decasillabi</hi> concitati, i ca-
+               <lb facs="#z161" break="no"/>valieri si battoni in <hi rend="italic">senari</hi> e in <hi rend="italic">quinari</hi>, e son sem-
+               <lb facs="#z162" break="no"/>pre o <hi rend="italic">neri</hi> o <hi rend="italic">rossi</hi> o <hi rend="italic">verdi</hi> o <hi rend="italic">gialli</hi>.... insomma d'un
+               <lb facs="#z163"/>pezzo, cioè, d'un color solo.
+            </p>
+            <cb n="2" xml:id="col_2-p.49"/>
+            <p xml:id="p_9_poeta" rend="first-line-indented">
+               <lb facs="#z164"/>Ciò che maggiormente preoccupa il poeta è la
+               <lb facs="#z165"/>scelta dei nomi. Egli si lambicca il cervello per tro-
+               <lb facs="#z166" break="no"/>varne di gentili. I suoi cavalieri hanno sempre nome
+               <lb facs="#z167"/>Urlico, Ugo, Arturo; le dame Ida, Oda, Ada... stavo
+               <lb facs="#z168"/>per dire Uda!.... <persName type="real" ref="coverlessListPerson.xml#Michele">Michele</persName> e <persName type="real" ref="coverlessListPerson.xml#Felice">Felice</persName> perdonate al vo- 
+               <lb facs="#z169"/>stro confratello!... — Gli <hi rend="italic">amanti non riamati</hi> si chia-
+               <lb facs="#z170"/>mano sempre Tristano o Rambaldo, ma Rambal-
+               <lb facs="#z171" break="no"/>do è già qualche cosa di meno odioso... Tristano è
+               <lb facs="#z172"/>il tipo, il nome favorito, l'abbominabile dei nomi!...
+               <lb facs="#z173"/>Nè il poeta toccherebbe la lira per tutto l'oro del
+               <lb facs="#z174"/>mondo per un campione che si chiamasse Matteo, an-
+               <lb facs="#z175" break="no"/>corchè costui fosse il più gran paladino e il più bel-
+               <lb facs="#z176" break="no"/>l'uomo di tutto l'orbe terracqueo.
+            </p>
+            <p xml:id="p_10_poeta" rend="first-line-indented">
+               <lb facs="#z177"/>Il poeta romantico approfitta senza restrizione di
+               <lb facs="#z178"/>tutte quelle parole che vengono chiamate <hi rend="italic">poetiche</hi>
+               <lb facs="#z179"/>e che lo <persName type="real" ref="coverlessListPerson.xml#giovanniScavia">Scavia</persName> ha raccolto con tanta cura.
+            </p>
+            <p xml:id="p_11_poeta" rend="first-line-indented">
+               <lb facs="#z180"/>Invece di vecchio egli dirà sempre <hi rend="italic">veglio</hi>; di spec-
+               <lb facs="#z181" break="no"/>chio, <hi rend="italic">speglio</hi>; invece di ragazza dirà <hi rend="italic">donzella</hi>; par-
+               <lb facs="#z182" break="no"/>lerà del suo <hi rend="italic">plettro</hi>, dell'<hi rend="italic">imago</hi> sognata, degli <hi rend="italic">orical-
+               <lb facs="#z183" break="no"/>chi</hi> che <hi rend="italic">premono</hi>.
+            </p>
+            <p xml:id="p_12_poeta" rend="first-line-indented">
+               <lb facs="#z184"/>Le sue ballate cominciano invariabilmente colla
+               <lb facs="#z185"/>descrizione delle persone d'<hi rend="italic">ambo i sessi</hi>, destinate
+               <lb facs="#z186"/>alle parti di protagonisti.
+            </p>
+            <p xml:id="p_13_poeta" rend="first-line-indented">
+               <lb facs="#z187"/>Uditelo:<lb facs="#z187"/>
+               <lg type="stanza" rend="first-line-outdented" rhyme="abab-cdcd">
+                  <l facs="#z188"><persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName>, bella come rosa,</l>
+                  <l facs="#z189">D'ogni fiore il più gentil,</l>
+                  <l facs="#z190">Era mesta, era amorosa</l>
+                  <l facs="#z191">Come un zeffiro d'April....,</l>
+                  <l real="indented" facs="#z192">E d'<persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName> la sua imago</l>
+                  <l facs="#z193">Stava pinta nel pensier....</l>
+                  <l facs="#z194">Ed <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName> era il più vago</l>
+                  <l facs="#z195">Il più prò dei cavalier.</l>
+               </lg>
+               <lg rend="first-line-outdented" rhyme="abab-cdcd">
+                  <l facs="#z196">Al veron della donzella</l>
+                  <l facs="#z197">Il garzone si recò</l>
+                  <l facs="#z198">E, sul plettro, ad <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName> bella</l>
+                  <l facs="#z199">Il suo amor così svelò:</l>
+                  <l real="indented" facs="#z200"><said>« Splende in ciel la bianca luna:</said></l>
+                  <l facs="#z201"><said>« Tutto tace intorno a me</said></l>
+                  <l facs="#z202"><said>« Ed in mezzo all'aria bruna</said></l>
+                  <l facs="#z203"><said>« La mia voce sale a te.....</said></l>
+               </lg>
+            </p>
+            <p xml:id="p_14_poeta" rend="first-line-indented">
+               <lb facs="#z204"/>La <hi rend="italic">donzella</hi> ascolta pazientemente 14 quartine di
+               <lb facs="#z205"/>ottonari che seguitano su questo tòno, e per farla <w lemma="finita">fi-
+               <pb xml:id="Farfalla_1876_0_2_7_50" facs="#s3"/>
+               <cb n="3" xml:id="col_1-p.50"/>
+               <lb facs="#z206"/>nita</w>, invita il <hi rend="italic">garzon</hi> a salire sul suo <hi rend="italic">veron</hi> con una
+               <lb facs="#z207"/>scala <hi rend="italic">a corda</hi> e gli <hi rend="italic">accorda</hi> un abboccamento. —     
+            </p>
+            <p xml:id="p_15_poeta" rend="first-line-indented">
+               <lb facs="#z208"/><rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">Ella</rs> dice.
+               <lg rend="first-line-outdented" rhyme="abab-cdcd">
+                  <l facs="#z209"><said direct="true" aloud="true"><rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ulrico">T'</rs>amo anch'io... ma dir non l'oso</said></l>
+                  <l facs="#z210"><said direct="true" aloud="true">Celo e soffoco l'amor....</said></l>
+                  <l facs="#z211"><said direct="true" aloud="true">Ben vorrei chiamarti sposo,</said></l>
+                  <l facs="#z212"><said direct="true" aloud="true">Ma si oppone il genitor!...</said></l>
+                  <l real="outdented" facs="#z213"><said direct="true" aloud="true">Oggi stesso egli m'ha detto,</said></l>
+                  <l facs="#z214"><said direct="true" aloud="true">Indicando il rio <persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristan</persName>:</said></l>
+                  <l facs="#z215"><said direct="true" aloud="true">« <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Tristano">Egli</rs>, il sai, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">ti</rs> porta affetto....</said></l>
+                  <l facs="#z216"><said direct="true" aloud="true">« Per <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Tristano">lui</rs> serbo la tua man!... »</said></l>
+               </lg>
+            </p>
+            <p xml:id="p_16_poeta" rend="first-line-indented">
+               <lb facs="#z217"/>Allora <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName> si dispera e grida:
+               <lg rend="first-line-outdented" rhyme="abab-c">
+                  <l facs="#z218"><said direct="true" aloud="true">Se ci avversa la sorte fatale</said></l>
+                  <l facs="#z219"><said direct="true" aloud="true">Vieni; andiamo; fuggiamo di qui!</said></l>
+                  <l facs="#z220"><said direct="true" aloud="true">Sulla groppa di <persName type="fictional" ref="coverlessListPerson.xml#Saur">Saur</persName>, che ha l'ale,</said></l>
+                  <l facs="#z221"><said direct="true" aloud="true">Sarem lungi ancor prima del dì....</said></l>
+                  <l facs="#z222" rend="outdented"><said direct="true" aloud="true">Vieni; andiamo; fuggiamo mia bella....</said></l>
+                  <l facs="#z223"><choice><abbr>ecc<am>.</am></abbr> <expan resp="#NFB">ecc<ex>etera</ex></expan></choice> <choice><abbr>ecc<am>.</am></abbr> <expan resp="#NFB">ecc<ex>etera</ex></expan></choice></l>
+               </lg>
+            </p>
+            <metamark function="sectionDivider" facs="#z224">*</metamark>
+            <p xml:id="p_17_poeta" rend="first-line-indented">
+               <lb facs="#z225"/>Pare che <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName> con 48 decasillabi riesca a far
+               <lb facs="#z226"/>decidere <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName>. Forse <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">costei</rs>, temendone altri quaran-
+               <lb facs="#z227"/>totto, preferisce la fuga a tale supplizio.... Fatto sta
+               <lb facs="#z228"/>che nel capitolo successivo il poeta lo fa chiaramen-
+               <lb facs="#z229" break="no"/>te capire cantando:
+               <lg rend="first-line-outdented" rhyme="abba-acca-adda-aeea" resp="#NFB">
+                  <l facs="#z230"><said direct="true" aloud="true">« Su, galoppa mio <name type="epithet" subtype="fictional" ref="coverlessListPerson.xml#Saur">bruno corsier</name>,</said></l>
+                  <l facs="#z231"><said direct="true" aloud="true">« Su, galoppa, divora la via...</said></l>
+                  <l facs="#z232"><said direct="true" aloud="true">« Su, galoppa, divora la via...</said></l>
+                  <l facs="#z233"><said direct="true" aloud="true">« Su, galoppa, mio <name type="epithet" subtype="fictional" ref="coverlessListPerson.xml#Saur">bruno corsier</name>! »</said></l>
+                  <l facs="#z234" rend="indented">Della notte nel bujo mistero</l>
+                  <l facs="#z235">Sen fuggiva la coppia beata,</l>
+                  <l facs="#z236">Qual saetta dal cielo scagliata</l>
+                  <l facs="#z237">E veloce siccome il pensier!</l>
+                  <l facs="#z238" rend="outdented">La criniera del <name type="epithet" subtype="fictional" ref="coverlessListPerson.xml#Saur">bruno corsiero</name></l>
+                  <l facs="#z239">Svolazzava, scomposta dal vento.....</l>
+                  <l facs="#z240">Brilla <hi rend="italic">ognora</hi> il bell'astro d'argento</l>
+                  <l facs="#z241">E le stelle risplendono in ciel....</l>
+                  <l facs="#z242" rend="indented">Della notte nel bujo mistero</l>
+                  <l facs="#z243">Una nube di polve sorgeva...</l>
+                  <l facs="#z244"><persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName> intanto, sommessa, piangeva...</l>
+                  <l facs="#z245">Preda al vento è il suo candido vel!</l>
+               </lg>
+            </p>
+            <metamark function="sectionDivider" facs="#z246">*</metamark>
+            <p xml:id="p_18_poeta" rend="first-line-indented">
+               <lb facs="#z247"/>Qui il poeta mette in bocca ad <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName> un tenerissi-
+               <lb facs="#z248" break="no"/>mo addio di 20 quartine di settenari. <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">Ella</rs> saluta il
+               <lb facs="#z249"/><hi rend="italic">natio maniero</hi>, il <hi rend="italic">vegliardo genitor</hi> che porterà sem-
+               <lb facs="#z250" break="no"/>pre nel <hi rend="italic">pensiero</hi> e nel <hi rend="italic">cuor</hi> — Saluta la tomba della
+               <lb facs="#z251"/>madre, la sua stanza da letto, i suoi fiori, la sua
+               <lb facs="#z252"/>bambola, il gatto di casa <choice><abbr>ecc<am>.</am></abbr> <expan resp="#NFB">ecc<ex>etera</ex></expan></choice> <choice><abbr>ecc<am>.</am></abbr> <expan resp="#NFB">ecc<ex>etera</ex></expan></choice>
+            </p>
+            <p xml:id="p_19_poeta" rend="first-line-indented">
+               <lb facs="#z253"/>Ma dàlli e dàlli anche le bestie crepano! Il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Saur">ca-
+               <lb facs="#z254" break="no"/>vallo</rs> per la rapida corsa, non ne può più; scoppia e
+               <lb facs="#z255"/>cade morto.
+            </p>
+            <p xml:id="p_20_poeta" rend="first-line-indented">
+               <lb facs="#z256"/>Ad un tratto s'ode la pesta d'un altro corsiero.
+               <lb facs="#z257"/>— La pesta s'avvicina.....
+               <lb facs="#z258"/>Ahi!.. Oh!.. Ehi!..
+            </p>
+            <p xml:id="p_21_poeta" rend="first-line-indented">
+               <lb facs="#z259"/>È <hi rend="italic"><persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName></hi>, col <hi rend="italic">brando</hi> in <hi rend="italic">mano</hi> che ha scoperto
+               <lb facs="#z260"/>il <hi rend="italic">tutto</hi> e <hi rend="italic">riparando</hi> al <hi rend="italic">lutto</hi> corre dietro ai fuggitivi
+               <lb facs="#z261"/>e.... li raggiunge.
+            </p>
+            <p xml:id="p_22_poeta" rend="first-line-indented">
+               <lb facs="#z262"/>Gran scena d'insulti.
+               <lg rhyme="aabc-ddee-fc">
+                  <l facs="#z263"><said direct="true" aloud="true">« Fellone, insano! »</said></l>
+                  <l facs="#z264">Dice <persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName>,</l>
+                  <l facs="#z265"><said direct="true" aloud="true">« D'imbelli femine</said></l>
+                  <l facs="#z266"><said direct="true" aloud="true">« Rio rapitor! »</said></l>
+                  <cb n="4" xml:id="col_2-p.50"/>
+                  <l facs="#z267">Grida al nemico</l>
+                  <l facs="#z268">Il prode <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName>:</l>
+                  <l facs="#z269"><said direct="true" aloud="true">« A me fellone?</said></l>
+                  <l facs="#z270"><said direct="true" aloud="true">« Vieni a tenzone! »</said></l>
+                  <l facs="#z271">E colla spada</l>
+                  <l facs="#z272">Gli cerca il cuor!...</l>
+               </lg>
+            </p>
+            <p xml:id="p_23_poeta" rend="first-line-indented">
+               <lb facs="#z273"/>Ma <persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName> non sta colle mani alla cintola! Colla
+               <lb facs="#z274" break="no"/>sua lama di <placeName type="real" ref="coverlessListPlace.xml#Toledo">Toledo</placeName> (oh! le lame di <placeName type="real" ref="coverlessListPlace.xml#Toledo">Toledo</placeName> come de-
+               <lb facs="#z275" break="no"/>vono essere consunte!) colla sua lama di <placeName type="real" ref="coverlessListPlace.xml#Toledo">Toledo</placeName>, dico,
+               <lb facs="#z276"/><persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName> si difende — <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName>, vedendo che la prendono
+               <lb facs="#z277"/>sul serio, si fa in mezzo a loro. — Proprio in quel
+               <lb facs="#z278"/>momento <persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName> tira una maledetta puntata all'av-
+               <lb facs="#z279" break="no"/>versario e la sua spada si immerge nel <hi rend="italic">niveo</hi> (è ob-
+               <lb facs="#z280" break="no"/>bligatorio!) petto di <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName>.
+            </p>
+            <p xml:id="p_24_poeta" rend="first-line-indented">
+               <lb facs="#z281"/>La quale <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName>
+               <lg real="first-line-outdented">
+                  <l facs="#z282">Siccome un fiore</l>
+                  <l facs="#z283">Della mattina</l>
+                  <l facs="#z284">Che giunto a vespero</l>
+                  <l facs="#z285">La testa china</l>
+                  <l facs="#z286">Vacilla e muor!</l>
+               </lg>
+            </p>
+            <metamark function="sectionDivider" facs="#z322">*</metamark>
+            <p xml:id="p_25_poeta" rend="first-line-indented">
+               <lb facs="#z287"/><persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName>, che non si aspettava una simile bug-
+               <lb facs="#z288" break="no"/>gera, resta un momento perplesso. — <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName> profitta
+               <lb facs="#z289"/>della sua distrazione e te lo passa netto da parte a
+               <lb facs="#z290"/>parte.... ma poi, abbandonandosi sul corpo della <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">a-
+               <lb facs="#z291" break="no"/>dorata</rs>, si trafigge egli pure e canta, morendo:
+               <lg real="first-line-outdented" rhyme="abcbd-efgfd">
+                  <l facs="#z292"><said direct="true" aloud="true">Come una lampada</said></l>
+                  <l facs="#z293"><said direct="true" aloud="true">Cui l'olio manca</said></l>
+                  <l facs="#z294"><said direct="true" aloud="true">La mia si chiude</said></l>
+                  <l facs="#z295"><said direct="true" aloud="true">Pupilla stanca!...</said></l>
+                  <l facs="#z296"><said direct="true" aloud="true"><rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ulrico">Io</rs> muoio! Ahimè!</said></l>
+                  <l facs="#z297" rend="indented"><said direct="true" aloud="true">Pur, dal mio ciglio</said></l>
+                  <l facs="#z298"><said direct="true" aloud="true">Non cade il pianto,</said></l>
+                  <l facs="#z299"><said direct="true" aloud="true">Perchè m'è dato</said></l>
+                  <l facs="#z300"><said direct="true" aloud="true">Morir d'accanto</said></l>
+                  <l facs="#z301"><said direct="true" aloud="true">O cara, a <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Ada">te!</rs></said></l>
+               </lg>
+            </p>
+            <metamark function="sectionDivider" facs="#z323">*</metamark>
+            <p xml:id="p_26_poeta" rend="first-line-indented">
+               <lb facs="#z302"/>Alla mattina un pio solitario trova i quattro ca-
+               <lb facs="#z303" break="no"/>daveri sulla via. — Con ammirabile imparzialità, egli
+               <lb facs="#z304"/>seppellisce l'uno al fianco dell'altro, sotto una quer-
+               <lb facs="#z305" break="no"/>cia, <persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName> e <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName>, e getta il povero <persName type="fictional" ref="coverlessListPerson.xml#Tristano">Tristano</persName> col di
+               <lb facs="#z306"/>sgraziato <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Saur">cavallo</rs>, l'unico forse, fra tanta strage, che
+               <lb facs="#z307"/>sia veramente morto di crepacuore, in una stessa
+               <lb facs="#z308"/>fossa, presso un'altra quercia.
+               <lb facs="#z309" rend="indented"/>Fortunate le ghiande!
+            </p>
+            <metamark function="sectionDivider" facs="#z324">*</metamark>
+            <p xml:id="p_27_poeta" rend="first-line-indented">
+               <lb facs="#z310"/>Il poeta chiude la <hi rend="italic">ballata</hi> coll'epitaffio posto sulla
+               <lb facs="#z311"/>tomba dei due amanti:
+               <lg rend="first-line-outdented" rhyme="abab-cdcd">
+                  <l facs="#z312">Passegger, se l'alma hai pia</l>
+                  <l facs="#z313">E se nutri un gentìl cor,</l>
+                  <l facs="#z314">Ti soffermi sulla via</l>
+                  <l facs="#z315">Questa croce di dolor!</l>
+                  <l facs="#z316" rend="indented">E alla coppia sventurata</l>
+                  <l facs="#z317">D'<persName type="fictional" ref="coverlessListPerson.xml#Ada">Ada</persName> e <persName type="fictional" ref="coverlessListPerson.xml#Ulrico">Ulrico</persName>, che si amâr,</l>
+                  <l facs="#z318">Una prece infervorata</l>
+                  <l facs="#z319">Ti ricorda d'innalzar!</l>
+               </lg>
+               <lb facs="#z320"/>Ed ecco fatto!
+            </p>
+         </div>
+         <div type="closer" facs="#z321">
+            <signed>
+               <persName type="real" ref="coverlessListPerson.xml#fernandoFontana">Fontana Fernando</persName>
+            </signed>
+         </div>
+      </body>
+   </text>
+  </TEI>
+  <TEI>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Emilio Zola. — L'assommoir. Paris, Charpentier &amp; Comp. editori L.3,50</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+            </edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                  <analytic>
+                     <title level="a">Emilio Zola. — L'assommoir. Paris, Charpentier &amp; Comp. editori L.3,50</title>
+                     <author ref="coverlessListPerson.xml#Nimpha">Nimpha</author>
+                  </analytic>
+                  <monogr>
+                     <title level="j" ref="#farfalla">La Farfalla</title>
+                     <imprint>
+                        <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                        <date when="1877">1877</date>
+                     </imprint>
+                     <biblScope unit="volume">3</biblScope>
+                     <biblScope unit="issue">5</biblScope>
+                     <biblScope unit="page">40-42</biblScope>
+                  </monogr>
+               </biblStruct>
+            </listBibl>
+            
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>Codifica realizzata come progetto di esame per l'esame di codifica di testi.</p>
+        </projectDesc>
+        <editorialDecl>
+           <hyphenation>
+              <p>Si è scelto di mantenere i trattini di marcatura degli "a capo" in fine riga, in favore di una resa più fedele alla fonte primaria, e per una visualizzazione più corretta in html</p>
+           </hyphenation>
+           <normalization>
+              <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di
+                 esplicitarne la semantica con l'uso del tag corrispondente.</p>
+           </normalization>
+           <punctuation>
+              <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata
+                 usando il carattere corrispondente.</p>
+           </punctuation>
+           <quotation>
+              <p>Tutti i marcatori di discorso diretto sono stati mantenuti.</p>
+              <p>Si è scelto di usare il <tag>said</tag> per le occorrenze di discorso diretto, sia in caso di prosa che in caso di poesia</p>
+           </quotation>
+           <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+           <interpretation>
+                  <p>Si è scelto di indicare con <tag>unclear</tag> le occorrenze di elementi poco chiari/assenti sulla fonte primaria, quali lettere illeggibili e parole incomplete. All'interno del <tag>unclear</tag> è indicata la parola completa/il carattere mancante.</p>
+               </interpretation>
+        </editorialDecl>
+     </encodingDesc>
+     <profileDesc>
+      <textClass>
+           <keywords>
+              <term type="text" subtype="entrata_bibliografica">Entrata bibliografica</term>
+           </keywords>
+			<keywords scheme="#ListTaxonomy">
+              <term type="themes" ref="coverlessTassonomia.xml#degradazioneMorale">Degradazione morale</term>
+              <term type="themes" ref="coverlessTassonomia.xml#degradazioneSociale">Degradazione sociale</term>
+              <term type="themes" ref="coverlessTassonomia.xml#violenzaFamiliare">Violenza familiare</term>
+                  <term type="themes" ref="coverlessTassonomia.xml#criticaSociale">Critica sociale</term>
+           </keywords>
+        </textClass>
+        <creation>
+           <placeName ref="coverlessListPlace.xml#CA">Bientina</placeName>
+           <date when="31-07-2026">31 Luglio 2026</date>
+        </creation>
+        <abstract>
+<p>In questa entrata bibliografica, Nimpha analizza L'ammazzatoio di Zola, descrivendone brevemente la trama e soffermandosi su alcuni particolari, al fine di evidenziare i temi della degradazione sociale e morale. Inoltre, Nimpha sottolinea come l'opera sia un esempio di 'tutto il mondo operaio e della protesta socio-economica contenuta in essa: il 'popolaccio' non è che tale per colpa delle classi dirigenti. </p></abstract>
+        <langUsage>
+           <language ident="it">Italiano</language>
+           <language ident="fr">Francese</language>
+        </langUsage>
+     </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface xml:id="s4">
+  <graphic xml:id="g4" url="Farfalla_1877_0_3_5_40.png" width="902px" height="1326px"/>
+
+  <zone xml:id="z325" ulx="568" uly="852" lrx="742" lry="881"/>
+  <zone xml:id="z326" ulx="631" uly="893" lrx="678" lry="901"/>
+  <zone xml:id="z327" ulx="503" uly="907" lrx="824" lry="921"/>
+  <zone xml:id="z328" ulx="485" uly="924" lrx="648" lry="937"/>
+  <zone xml:id="z329" ulx="504" uly="949" lrx="822" lry="960"/>
+  <zone xml:id="z330" ulx="484" uly="964" lrx="824" lry="971"/>
+  <zone xml:id="z331" ulx="485" uly="974" lrx="822" lry="987"/>
+  <zone xml:id="z332" ulx="506" uly="987" lrx="822" lry="1001"/>
+  <zone xml:id="z333" ulx="483" uly="1002" lrx="824" lry="1015"/>
+  <zone xml:id="z334" ulx="483" uly="1015" lrx="715" lry="1025"/>
+  <zone xml:id="z335" ulx="506" uly="1027" lrx="822" lry="1039"/>
+  <zone xml:id="z336" ulx="487" uly="1040" lrx="822" lry="1052"/>
+  <zone xml:id="z337" ulx="485" uly="1055" lrx="688" lry="1065"/>
+  <zone xml:id="z338" ulx="506" uly="1065" lrx="821" lry="1079"/>
+  <zone xml:id="z339" ulx="484" uly="1079" lrx="818" lry="1093"/>
+  <zone xml:id="z340" ulx="487" uly="1094" lrx="820" lry="1104"/>
+  <zone xml:id="z341" ulx="487" uly="1105" lrx="821" lry="1115"/>
+  <zone xml:id="z342" ulx="487" uly="1118" lrx="823" lry="1127"/>
+  <zone xml:id="z343" ulx="485" uly="1132" lrx="823" lry="1140"/>
+  <zone xml:id="z344" ulx="487" uly="1146" lrx="610" lry="1158"/>
+  <zone xml:id="z345" ulx="511" uly="1156" lrx="821" lry="1168"/>
+  <zone xml:id="z346" ulx="490" uly="1173" lrx="819" lry="1181"/>
+  <zone xml:id="z347" ulx="486" uly="1182" lrx="827" lry="1193"/>
+  <zone xml:id="z348" ulx="486" uly="1195" lrx="822" lry="1208"/>
+  <zone xml:id="z349" ulx="483" uly="1210" lrx="735" lry="1225"/>
+
+</surface>
+
+<surface xml:id="s5">
+  <graphic xml:id="g5" url="Farfalla_1877_0_3_5_41.png" width="904px" height="1326px"/>
+
+  <zone xml:id="z350" ulx="263" uly="138" lrx="280" lry="158"/>
+  <zone xml:id="z351" ulx="119" uly="162" lrx="266" lry="179"/>
+  <zone xml:id="z352" ulx="121" uly="178" lrx="442" lry="191"/>
+  <zone xml:id="z353" ulx="96" uly="191" lrx="439" lry="204"/>
+  <zone xml:id="z354" ulx="97" uly="206" lrx="440" lry="218"/>
+  <zone xml:id="z355" ulx="102" uly="219" lrx="441" lry="231"/>
+  <zone xml:id="z356" ulx="102" uly="233" lrx="416" lry="242"/>
+  <zone xml:id="z357" ulx="119" uly="243" lrx="439" lry="255"/>
+  <zone xml:id="z358" ulx="98" uly="257" lrx="440" lry="269"/>
+  <zone xml:id="z359" ulx="100" uly="271" lrx="441" lry="279"/>
+  <zone xml:id="z360" ulx="100" uly="282" lrx="439" lry="295"/>
+  <zone xml:id="z361" ulx="100" uly="299" lrx="336" lry="309"/>
+  <zone xml:id="z362" ulx="122" uly="308" lrx="439" lry="321"/>
+  <zone xml:id="z363" ulx="98" uly="321" lrx="441" lry="333"/>
+  <zone xml:id="z364" ulx="97" uly="334" lrx="440" lry="348"/>
+  <zone xml:id="z365" ulx="99" uly="346" lrx="362" lry="360"/>
+  <zone xml:id="z366" ulx="114" uly="358" lrx="441" lry="374"/>
+  <zone xml:id="z367" ulx="99" uly="374" lrx="223" lry="391"/>
+  <zone xml:id="z368" ulx="119" uly="386" lrx="440" lry="400"/>
+  <zone xml:id="z369" ulx="98" uly="401" lrx="438" lry="414"/>
+  <zone xml:id="z370" ulx="100" uly="413" lrx="411" lry="426"/>
+  <zone xml:id="z371" ulx="121" uly="426" lrx="236" lry="441"/>
+  <zone xml:id="z372" ulx="122" uly="438" lrx="437" lry="451"/>
+  <zone xml:id="z373" ulx="96" uly="452" lrx="442" lry="464"/>
+  <zone xml:id="z374" ulx="99" uly="464" lrx="439" lry="477"/>
+  <zone xml:id="z375" ulx="100" uly="480" lrx="437" lry="492"/>
+  <zone xml:id="z376" ulx="103" uly="494" lrx="441" lry="502"/>
+  <zone xml:id="z377" ulx="97" uly="504" lrx="334" lry="516"/>
+  <zone xml:id="z378" ulx="120" uly="514" lrx="438" lry="530"/>
+  <zone xml:id="z379" ulx="98" uly="530" lrx="194" lry="543"/>
+  <zone xml:id="z380" ulx="119" uly="542" lrx="438" lry="555"/>
+  <zone xml:id="z381" ulx="96" uly="557" lrx="439" lry="570"/>
+  <zone xml:id="z382" ulx="102" uly="569" lrx="441" lry="582"/>
+  <zone xml:id="z383" ulx="99" uly="583" lrx="441" lry="595"/>
+  <zone xml:id="z384" ulx="98" uly="595" lrx="259" lry="609"/>
+  <zone xml:id="z385" ulx="118" uly="610" lrx="441" lry="622"/>
+  <zone xml:id="z386" ulx="98" uly="621" lrx="309" lry="635"/>
+  <zone xml:id="z387" ulx="116" uly="635" lrx="440" lry="647"/>
+  <zone xml:id="z388" ulx="100" uly="644" lrx="440" lry="661"/>
+  <zone xml:id="z389" ulx="100" uly="658" lrx="439" lry="673"/>
+  <zone xml:id="z390" ulx="120" uly="671" lrx="437" lry="685"/>
+  <zone xml:id="z391" ulx="97" uly="683" lrx="391" lry="699"/>
+  <zone xml:id="z392" ulx="118" uly="701" lrx="437" lry="711"/>
+  <zone xml:id="z393" ulx="97" uly="711" lrx="439" lry="727"/>
+  <zone xml:id="z394" ulx="98" uly="728" lrx="229" lry="738"/>
+  <zone xml:id="z395" ulx="263" uly="739" lrx="274" lry="750"/>
+  <zone xml:id="z396" ulx="118" uly="757" lrx="439" lry="771"/>
+  <zone xml:id="z397" ulx="98" uly="770" lrx="439" lry="785"/>
+  <zone xml:id="z398" ulx="97" uly="785" lrx="176" lry="800"/>
+  <zone xml:id="z399" ulx="119" uly="800" lrx="437" lry="811"/>
+  <zone xml:id="z400" ulx="99" uly="810" lrx="435" lry="824"/>
+  <zone xml:id="z401" ulx="100" uly="821" lrx="436" lry="836"/>
+  <zone xml:id="z402" ulx="99" uly="836" lrx="334" lry="849"/>
+  <zone xml:id="z403" ulx="118" uly="849" lrx="438" lry="864"/>
+  <zone xml:id="z404" ulx="99" uly="863" lrx="437" lry="875"/>
+  <zone xml:id="z405" ulx="100" uly="875" lrx="438" lry="889"/>
+  <zone xml:id="z406" ulx="102" uly="890" lrx="439" lry="903"/>
+  <zone xml:id="z407" ulx="100" uly="900" lrx="438" lry="917"/>
+  <zone xml:id="z408" ulx="101" uly="915" lrx="438" lry="928"/>
+  <zone xml:id="z409" ulx="102" uly="932" lrx="436" lry="941"/>
+  <zone xml:id="z410" ulx="122" uly="942" lrx="436" lry="955"/>
+  <zone xml:id="z411" ulx="102" uly="957" lrx="207" lry="969"/>
+  <zone xml:id="z412" ulx="121" uly="967" lrx="324" lry="977"/>
+  <zone xml:id="z413" ulx="122" uly="980" lrx="437" lry="994"/>
+  <zone xml:id="z414" ulx="97" uly="991" lrx="310" lry="1005"/>
+  <zone xml:id="z415" ulx="117" uly="1005" lrx="437" lry="1019"/>
+  <zone xml:id="z416" ulx="97" uly="1017" lrx="313" lry="1032"/>
+  <zone xml:id="z417" ulx="114" uly="1033" lrx="438" lry="1046"/>
+  <zone xml:id="z418" ulx="103" uly="1045" lrx="258" lry="1058"/>
+  <zone xml:id="z419" ulx="119" uly="1058" lrx="437" lry="1072"/>
+  <zone xml:id="z420" ulx="98" uly="1070" lrx="438" lry="1086"/>
+  <zone xml:id="z421" ulx="98" uly="1086" lrx="437" lry="1098"/>
+  <zone xml:id="z422" ulx="99" uly="1100" lrx="436" lry="1111"/>
+  <zone xml:id="z423" ulx="97" uly="1112" lrx="437" lry="1125"/>
+  <zone xml:id="z424" ulx="100" uly="1125" lrx="434" lry="1135"/>
+  <zone xml:id="z425" ulx="100" uly="1137" lrx="224" lry="1152"/>
+  <zone xml:id="z426" ulx="263" uly="1147" lrx="276" lry="1162"/>
+  <zone xml:id="z427" ulx="117" uly="1166" lrx="439" lry="1176"/>
+  <zone xml:id="z428" ulx="97" uly="1180" lrx="437" lry="1191"/>
+  <zone xml:id="z429" ulx="98" uly="1190" lrx="438" lry="1206"/>
+  <zone xml:id="z430" ulx="98" uly="1207" lrx="435" lry="1217"/>
+  <zone xml:id="z431" ulx="104" uly="1219" lrx="434" lry="1232"/>
+
+  <zone xml:id="z432" ulx="473" uly="138" lrx="814" lry="153"/>
+  <zone xml:id="z433" ulx="474" uly="151" lrx="816" lry="167"/>
+  <zone xml:id="z434" ulx="474" uly="168" lrx="814" lry="181"/>
+  <zone xml:id="z435" ulx="473" uly="180" lrx="813" lry="194"/>
+  <zone xml:id="z436" ulx="473" uly="196" lrx="813" lry="206"/>
+  <zone xml:id="z437" ulx="476" uly="205" lrx="815" lry="219"/>
+  <zone xml:id="z438" ulx="474" uly="219" lrx="813" lry="233"/>
+  <zone xml:id="z439" ulx="476" uly="232" lrx="811" lry="243"/>
+  <zone xml:id="z440" ulx="473" uly="245" lrx="811" lry="258"/>
+  <zone xml:id="z441" ulx="475" uly="261" lrx="643" lry="273"/>
+  <zone xml:id="z442" ulx="493" uly="272" lrx="810" lry="283"/>
+  <zone xml:id="z443" ulx="474" uly="285" lrx="811" lry="299"/>
+  <zone xml:id="z444" ulx="473" uly="299" lrx="814" lry="311"/>
+  <zone xml:id="z445" ulx="474" uly="312" lrx="811" lry="323"/>
+  <zone xml:id="z446" ulx="474" uly="324" lrx="810" lry="335"/>
+  <zone xml:id="z447" ulx="473" uly="334" lrx="810" lry="348"/>
+  <zone xml:id="z448" ulx="471" uly="349" lrx="811" lry="360"/>
+  <zone xml:id="z449" ulx="473" uly="362" lrx="813" lry="374"/>
+  <zone xml:id="z450" ulx="473" uly="376" lrx="813" lry="388"/>
+  <zone xml:id="z451" ulx="473" uly="389" lrx="812" lry="399"/>
+  <zone xml:id="z452" ulx="474" uly="405" lrx="811" lry="415"/>
+  <zone xml:id="z453" ulx="473" uly="415" lrx="511" lry="430"/>
+  <zone xml:id="z454" ulx="492" uly="427" lrx="670" lry="444"/>
+  <zone xml:id="z455" ulx="636" uly="450" lrx="648" lry="463"/>
+  <zone xml:id="z456" ulx="490" uly="472" lrx="815" lry="490"/>
+  <zone xml:id="z457" ulx="473" uly="490" lrx="812" lry="506"/>
+  <zone xml:id="z458" ulx="473" uly="501" lrx="811" lry="514"/>
+  <zone xml:id="z459" ulx="472" uly="515" lrx="762" lry="529"/>
+  <zone xml:id="z460" ulx="493" uly="529" lrx="813" lry="541"/>
+  <zone xml:id="z461" ulx="474" uly="543" lrx="812" lry="554"/>
+  <zone xml:id="z462" ulx="473" uly="557" lrx="810" lry="567"/>
+  <zone xml:id="z463" ulx="473" uly="569" lrx="811" lry="582"/>
+  <zone xml:id="z464" ulx="473" uly="583" lrx="701" lry="595"/>
+  <zone xml:id="z465" ulx="492" uly="597" lrx="812" lry="607"/>
+  <zone xml:id="z466" ulx="474" uly="609" lrx="810" lry="617"/>
+  <zone xml:id="z467" ulx="469" uly="620" lrx="812" lry="632"/>
+  <zone xml:id="z468" ulx="473" uly="633" lrx="816" lry="647"/>
+  <zone xml:id="z469" ulx="475" uly="648" lrx="814" lry="658"/>
+  <zone xml:id="z470" ulx="473" uly="661" lrx="812" lry="672"/>
+  <zone xml:id="z471" ulx="474" uly="673" lrx="700" lry="685"/>
+  <zone xml:id="z472" ulx="493" uly="684" lrx="813" lry="699"/>
+  <zone xml:id="z473" ulx="472" uly="702" lrx="813" lry="709"/>
+  <zone xml:id="z474" ulx="475" uly="712" lrx="812" lry="724"/>
+  <zone xml:id="z475" ulx="475" uly="725" lrx="811" lry="738"/>
+  <zone xml:id="z476" ulx="473" uly="739" lrx="811" lry="750"/>
+  <zone xml:id="z477" ulx="471" uly="752" lrx="811" lry="765"/>
+  <zone xml:id="z478" ulx="471" uly="766" lrx="808" lry="777"/>
+  <zone xml:id="z479" ulx="475" uly="777" lrx="809" lry="790"/>
+  <zone xml:id="z480" ulx="476" uly="791" lrx="808" lry="805"/>
+  <zone xml:id="z481" ulx="473" uly="806" lrx="807" lry="817"/>
+  <zone xml:id="z482" ulx="475" uly="817" lrx="811" lry="829"/>
+  <zone xml:id="z483" ulx="475" uly="831" lrx="810" lry="844"/>
+  <zone xml:id="z484" ulx="475" uly="843" lrx="686" lry="856"/>
+  <zone xml:id="z485" ulx="635" uly="865" lrx="648" lry="881"/>
+  <zone xml:id="z486" ulx="489" uly="885" lrx="814" lry="903"/>
+  <zone xml:id="z487" ulx="472" uly="902" lrx="814" lry="916"/>
+  <zone xml:id="z488" ulx="469" uly="915" lrx="814" lry="927"/>
+  <zone xml:id="z489" ulx="475" uly="929" lrx="811" lry="942"/>
+  <zone xml:id="z490" ulx="474" uly="944" lrx="811" lry="953"/>
+  <zone xml:id="z491" ulx="475" uly="955" lrx="810" lry="968"/>
+  <zone xml:id="z492" ulx="472" uly="966" lrx="811" lry="980"/>
+  <zone xml:id="z493" ulx="475" uly="980" lrx="811" lry="993"/>
+  <zone xml:id="z494" ulx="474" uly="994" lrx="813" lry="1006"/>
+  <zone xml:id="z495" ulx="474" uly="1005" lrx="812" lry="1017"/>
+  <zone xml:id="z496" ulx="472" uly="1017" lrx="708" lry="1032"/>
+  <zone xml:id="z497" ulx="493" uly="1030" lrx="809" lry="1042"/>
+  <zone xml:id="z498" ulx="472" uly="1044" lrx="812" lry="1059"/>
+  <zone xml:id="z499" ulx="477" uly="1058" lrx="810" lry="1070"/>
+  <zone xml:id="z500" ulx="474" uly="1071" lrx="809" lry="1086"/>
+  <zone xml:id="z501" ulx="473" uly="1086" lrx="811" lry="1097"/>
+  <zone xml:id="z502" ulx="473" uly="1101" lrx="628" lry="1112"/>
+  <zone xml:id="z503" ulx="495" uly="1110" lrx="809" lry="1123"/>
+  <zone xml:id="z504" ulx="474" uly="1124" lrx="811" lry="1137"/>
+  <zone xml:id="z505" ulx="473" uly="1136" lrx="809" lry="1145"/>
+  <zone xml:id="z506" ulx="472" uly="1151" lrx="809" lry="1164"/>
+  <zone xml:id="z507" ulx="473" uly="1162" lrx="809" lry="1176"/>
+  <zone xml:id="z508" ulx="474" uly="1176" lrx="808" lry="1187"/>
+  <zone xml:id="z509" ulx="475" uly="1188" lrx="515" lry="1202"/>
+  <zone xml:id="z510" ulx="490" uly="1199" lrx="810" lry="1216"/>
+  <zone xml:id="z511" ulx="472" uly="1215" lrx="651" lry="1231"/>
+</surface>
+
+<surface xml:id="s6">
+  <graphic xml:id="g6" url="Farfalla_1877_0_3_5_42.png" width="910px" height="1322px"/>
+
+  <zone xml:id="z512" ulx="268" uly="133" lrx="290" lry="153"/>
+  <zone xml:id="z513" ulx="126" uly="156" lrx="446" lry="171"/>
+  <zone xml:id="z514" ulx="104" uly="171" lrx="448" lry="187"/>
+  <zone xml:id="z515" ulx="107" uly="184" lrx="445" lry="196"/>
+  <zone xml:id="z516" ulx="107" uly="191" lrx="448" lry="213"/>
+  <zone xml:id="z517" ulx="108" uly="209" lrx="284" lry="223"/>
+  <zone xml:id="z518" ulx="127" uly="218" lrx="448" lry="237"/>
+  <zone xml:id="z519" ulx="107" uly="232" lrx="321" lry="252"/>
+  <zone xml:id="z520" ulx="126" uly="248" lrx="453" lry="264"/>
+  <zone xml:id="z521" ulx="107" uly="261" lrx="450" lry="277"/>
+  <zone xml:id="z522" ulx="108" uly="274" lrx="165" lry="287"/>
+  <zone xml:id="z523" ulx="332" uly="287" lrx="426" lry="307"/>
+
+</surface>
+
+
+   </facsimile>
+   <text>
+      <body>
+         <pb xml:id="Farfalla_1877_0_3_5_40_ammazzatoio" facs="#s4"/>
+         <div type="intestazione">
+            <head type="main" facs="#z325">Bibliografia</head>
+            <metamark function="sectionDivider" facs="#z326">—</metamark>
+         </div>
+         <cb n="1" xml:id="col_2-p.40"/>
+         <div type="text">
+         <p xml:id="p_1_ammazzatoio" rend="first-line-indented">
+            <persName type="real" ref="coverlessListPerson.xml#émileZola">Emilio Zola</persName>. — <title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr">L'assommoir</foreign></title>. <placeName type="real" ref="coverlessListPlace.xml#Paris"><foreign xml:lang="fr">Paris</foreign></placeName>. Charpentier<lb facs="#z327"/>
+            &amp; Comp. editori L. 3,50.<lb facs="#z328"/>
+         </p>
+         <p xml:id="p_2_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z329"/>Avete mai veduto un padrone-spazzacamino infe-
+            <lb facs="#z330" break="no"/>rocire contro lo sgraziato piccino ch'egli ha comprato
+            <lb facs="#z331"/>e cui batte regolarmente ogni mattina ed ogni sera?
+            <lb facs="#z332" rend="indented"/>Avete mai visto il lenone del lupanare il quale
+            <lb facs="#z333"/>schiaffeggia impunemente la miserabile che non ha
+            <lb facs="#z334"/>saputa guadagnare la sua giornata?
+            <lb facs="#z335" rend="indented"/>Avete mai visto un figlio alzar la mano sulla sua
+            <lb facs="#z336"/>vecchia madre, vituperando i di lei bianchi capegli
+            <lb facs="#z337"/>colle più orrende contumelie...?
+            <lb facs="#z338" rend="indented"/>Ebbene se avete veduto tutto questo; ebbene, allora
+            <lb facs="#z339"/>dei tre orrori diversi da voi provati fate un orror
+            <lb facs="#z340"/>solo: e questo orrore, in verità io vi dico, non sarà
+            <lb facs="#z341"/>ancora la millesima parte dell'orrore provato da me
+            <lb facs="#z342"/>alla lettura del nuovo romanzo <title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr" rend="italic">L'assommoir</foreign></title>, testè
+            <lb facs="#z343"/>pubblicato da <persName type="real" ref="coverlessListPerson.xml#émileZola">Emilio Zola</persName>, il valentissimo caposcuola
+            <lb facs="#z344"/>del genere realista.
+            <lb facs="#z345" rend="indented"/>Dieci volte ho gittato via il libro, perchè, qui, al
+            <lb facs="#z346"/>cuore, mi sentiva un vero dolor fisico; e dieci volte
+            <lb facs="#z347"/>l'ho ripreso, per quel medesimo senso di aere volontà
+            <lb facs="#z348"/>che spinge il ferito a tentare coll'unghia l'epidermide
+            <lb facs="#z349"/>d'una piaga non peranco cicatrizzata...
+         </p>
+         <pb xml:id="Farfalla_1877_0_3_5_41" facs="#s5"/>
+         <cb n="2" xml:id="col_1-p.41"/>
+         <metamark function="sectionDivider" facs="#z350">*</metamark>
+
+         <p xml:id="p_3_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z351"/>Vi condenso la favola.
+            <lb facs="#z352" rend="indented"/><persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName> è una bella ragazza: un'operaia di <placeName type="real" ref="coverlessListPlace.xml#Paris">Parigi</placeName>,
+            <lb facs="#z353"/><persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName> è anche lui un operaio; ma
+            <lb facs="#z354"/>un operaio vizioso, il quale, essendo bello e ben fatto,
+            <lb facs="#z355"/>vive « de' suoi mezzi personali. » Seduce <persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName>,
+            <lb facs="#z356"/>le fa fare un paio di figliuoli, eppoi l'abbandona.
+            <lb facs="#z357" rend="indented"/>Sola, sprovveduta, senza risorse, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Gervasia">questa donna</rs>
+            <lb facs="#z358"/>cerca un porto franco nel matrimonio, e diventa mo-
+            <lb facs="#z359" break="no"/>glie regolare d'un altro <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Couprau">operaio</rs> certo <persName type="fictional" ref="coverlessListPerson.xml#Couprau">Couprau</persName>, che
+            <lb facs="#z360"/>le vuole un bene dell'anima e che la tratta con una
+            <lb facs="#z361"/>squisitezza ed un affetto inenarrabili.
+            <lb facs="#z362" rend="indented"/>Vuole sventura che <persName type="fictional" ref="coverlessListPerson.xml#Couprau">Couprau</persName> ammali. I pochi ri-
+            <lb facs="#z363" break="no"/>sparmi vanno in fumo: e quando l'ultimo scudo esce
+            <lb facs="#z364"/>dalla topia dell'infermo, vi entra invece <persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName>,
+            <lb facs="#z365"/>fiancheggiato di alcune centinaia di lire.
+            <lb facs="#z366" rend="indented"/>— <said direct="true" aloud="true" resp="#NFB">Vuoi che le godiamo insieme?</said> dice lui alla sua
+            <lb facs="#z367"/><name type="epithet" subtype="fictional" ref="coverlessListPerson.xml#Gervasia">antica innamorata</name>.
+            <lb facs="#z368" rend="indented"/>La tentazione è più forte di quella problematica
+            <lb facs="#z369"/><persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName> cede e ri-
+            <lb facs="#z370" break="no"/>torna quella che era prima: la ganza di <persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName>.
+            <lb facs="#z371" rend="indented"/>Ma, e il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Couprau">marito</rs>?
+            <lb facs="#z372" rend="indented"/>Ah! <persName type="fictional" ref="coverlessListPerson.xml#Couprau">Couprau</persName>, il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Couprau">marito</rs>, che è in convalescenza
+            <lb facs="#z373"/>ha bisogno di mangiar bene e ber meglio per « ri-
+            <lb facs="#z374"/>mettersi in forze.» Motivo per cui accetta l'intervento
+            <lb facs="#z375"/>nel suo talamo dell'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Lantier">amante</rs>, cui domanda un solo cor
+            <lb facs="#z376"/>rispettivo: quello di poter ubbriacarsi d'assenzio da
+            <lb facs="#z377"/>sera a mattina e da mattina a sera.
+            <lb facs="#z378" rend="indented"/>Creata questa posizione orribile, il romanzo va
+            <lb facs="#z379"/>innanzi da sè.
+            <lb facs="#z380" rend="indented"/><persName type="fictional" ref="coverlessListPerson.xml#Couprau">Couprau</persName> beve alle spalle dell'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Lantier">amante</rs> di sua mo-
+            <lb facs="#z381" break="no"/>glie e gli fa da mezzano. <persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName> beve e corrompe
+            <lb facs="#z382"/>una sua ragazza di quattordici anni. <persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName> beve,
+            <lb facs="#z383" break="no"/>ma si stanca alla perfine di <persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName> e fa sua la mo-
+            <lb facs="#z384" break="no"/>glie d'un vicino di casa.
+            <lb facs="#z385" rend="indented"/>— <said direct="true" aloud="true" resp="#NFB">Ma che cosa vuoi ch'io faccia senza di <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Lantier">te</rs>?</said> —
+            <lb facs="#z386"/>— gli grida un giorno <persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName>.
+            <lb facs="#z387" rend="indented"/>— <said direct="true" aloud="true" resp="#NFB">Non hai di meglio</said> — risponde <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Lantier">lui</rs> — <said direct="true" aloud="true" resp="#NFB">che ac-
+            <lb facs="#z388" break="no"/>cettare le profferte d'amore che con tanta insistenza
+            <lb facs="#z389"/>ti va facendo il monatto che sta su al terzo piano...</said>
+            <lb facs="#z390" rend="indented"/>E <persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName> conduce nella stamberga del beccamorti
+            <lb facs="#z391"/>l'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Gervasia">amorosa</rs> di cui vuole ad ogni costo disfarsi.
+            <lb facs="#z392" rend="indented"/>Inutile aggiungere che la catastrofi del romanzo
+            <lb facs="#z393"/>vanno a svilupparsi nelle sale dell'ospedale ed in
+            <lb facs="#z394"/>quella della <placeName type="real" ref="coverlessListPlace.xml#morgueParis">Morgue</placeName>.
+         </p>
+         <metamark function="sectionDivider" facs="#z395">*</metamark>
+         <p xml:id="p_4_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z396"/>Qua e là sono delle pagine che fanno fremere;
+            <lb facs="#z397"/>degli episodii alla cui lettura i capelli si rizzano in
+            <lb facs="#z398"/>capo. Udite:
+            <lb facs="#z399"/>C'è <persName type="fictional" ref="coverlessListPerson.xml#Labe">Labe</persName>. È una fanciulletta di soli otto anni,
+            <lb facs="#z400"/>figlia d'un operaio perennemente ubbriaco. <persName type="fictional" ref="coverlessListPerson.xml#Labe">Labe</persName> non
+            <lb facs="#z401"/>ha più sua madre, ed a soli otto anni deve fare da
+            <lb facs="#z402"/>mamma a tre fratellini minori di <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">lei</rs>.
+            <lb facs="#z403" rend="indented"/>In compenso, suo padre <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">la</rs> batte spietatamente
+            <lb facs="#z404"/>due volte al giorno. L'opraio ha il vino cattivo e
+            <lb facs="#z405"/>sfoga le sue ire brutali sulla <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">piccina</rs>. <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">Costei</rs>, gra-
+            <lb facs="#z406" break="no"/>cile di complessione si piega sotto quella continua
+            <lb facs="#z407"/>tempesta di botte: dì per dì si avvizzisce, s'incurva,
+            <lb facs="#z408"/>reclina. Un bel giorno <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">essa</rs> sta per morire, sotto i
+            <lb facs="#z409"/>colpi più terribili del solito che suo padre le infligge.
+            <lb facs="#z410" rend="indented"/>— <said direct="true" aloud="true">Alzati, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">bestia</rs>, se non vuoi che oggi <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">ti</rs> finisca!</said>
+            <lb facs="#z411"/>— urla l'ebbro...
+            <lb facs="#z412" rend="indented"/>Ed alza nuovamente il bastone.
+            <lb facs="#z413" rend="indented"/>— <said direct="true" aloud="true">No, papà, te ne scongiuro, non battermi più...
+            <lb facs="#z414"/>Ti assicuro che ciò ti spiacerà...</said>
+            <lb facs="#z415" rend="indented"/>— <said direct="true" aloud="true"><foreign xml:lang="fr" rend="italic">Veux <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">tu</rs> sauter bête de rosse!</foreign></said> vocifera il beone.
+            <lb facs="#z416"/>E <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Labe">la</rs> tempesta d'altre scudisciate.
+            <lb facs="#z417" rend="indented"/>— <said direct="true" aloud="true">Ma non posso alzarmi, mio buon papà!... Sto
+            <lb facs="#z418"/>morendo, mi capisci......?</said>
+            <lb facs="#z419" rend="indented"/><rs type="person" subtype="pseudonym" ref="coverlessListPerson.xml#Nimpha">Io</rs> scrivo queste linee, e tengo spiegato innanzi
+            <lb facs="#z420"/>agli occhi il <rs type="work" subtype="real" ref="coverlessListWork.xml#ammazzatoio">libro</rs> dello <persName type="real" ref="coverlessListPerson.xml#émileZola">Zola</persName>, proprio laddove è de
+            <lb facs="#z421"/>scritta questa scena orridamente vera. Ebbene: mi
+            <lb facs="#z422"/>sento correre un brivido per tutto il corpo, e la fronte
+            <lb facs="#z423"/>mi s'imperla di gocce gelide. A voi dedurre quale e
+            <lb facs="#z424"/>quanta sia la potenza che si racchiude in questo spa-
+            <lb facs="#z425" break="no"/>smodico racconto...
+         </p>
+         <metamark function="sectionDivider" facs="#z426">*</metamark>
+         <p xml:id="p_5_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z427"/>Dunque il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Couprau">marito</rs>, la <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Gervasia">moglie</rs> e l'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Lantier">amante</rs>, ecco la
+            <lb facs="#z428"/>triade sociale su cui <persName type="real" ref="coverlessListPerson.xml#émileZola">Emilio Zola</persName> — <persName type="real" ref="coverlessListPerson.xml#émileZola">Zola</persName> di nome e
+            <lb facs="#z429"/>d'origine italiano — fonda il suo <rs type="work" ref="coverlessListWork.xml#ammazzatoio">romanzo</rs> quanto al
+            <lb facs="#z430"/>l'intreccio: ma quanto allo sviluppo la presentazione
+            <lb facs="#z431"/>dei protagonisti è ancora più turpe. La <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Gervasia">moglie</rs> <w lemma="infedele">infe-
+            <cb n="3" xml:id="col_2-p.41"/>
+            <lb facs="#z432" break="no"/>dele</w> che passa per la trafila di tutte le sozzure e fi-
+            <lb facs="#z433" break="no"/>nisce ebbra perenne, periodico zimbello ai birichini
+            <lb facs="#z434"/>del sobborgo. Il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#Couprau">marito</rs>, dapprincipio giovane, bello,
+            <lb facs="#z435"/>onesto, che mano mano si riavvolge nel leppo d'ogni
+            <lb facs="#z436"/>sozzura e muore all'ospedale vittima del <hi rend="italic">delirium
+            <lb facs="#z437"/>tremens</hi> alcoolico. <persName type="fictional" ref="coverlessListPerson.xml#Lantier">Lantier</persName> per ultimo, un volgare
+            <lb facs="#z438"/>seduttore un <foreign xml:lang="fr" rend="italic">Monsieur Alphonse</foreign>, finchè è forte e
+            <lb facs="#z439"/>robusto, e che termina col vivere alle spalle delle
+            <lb facs="#z440"/>ultime quadrantarie che popolano gli orridi specchi
+            <lb facs="#z441"/>della moderna <placeName type="real" ref="coverlessListPlace.xml#Babilonia">Babilonia</placeName>...
+            <lb facs="#z442"/>Intorno a questa trilogia si rannoda la descrizione
+            <lb facs="#z443" rend="indented"/>di tutto il mondo operaio: de' suoi costumi, dei suoi
+            <lb facs="#z444"/>fasti, ed anche de' suoi nefasti. Pare di assistere alla
+            <lb facs="#z445"/>giornata del lavoratore, del piccolo bottegaio; e quando
+            <lb facs="#z446"/>siamo al pranzo che <persName type="fictionale" ref="coverlessListPerson.xml#Gervasia">Gervasia</persName> offre a' suoi vicini,
+            <lb facs="#z447"/>senza sapere come pagherà poi il conto: e quando
+            <lb facs="#z448"/>siamo al banchetto di nozze al cui <foreign xml:lang="fr" rend="italic">dessert</foreign> fanno ca-
+            <lb facs="#z449" break="no"/>polino i coltelli perchè la spesa ha oltrepassato di
+            <lb facs="#z450"/>qualche soldo il preventivo — noi ci domandiamo
+            <lb facs="#z451"/>esterrefatti se tutto questo è parto fantastico dello
+            <lb facs="#z452"/><rs type="person" subtype="real" ref="coverlessListPerson.xml#émileZola">scrittore</rs> o se non piuttosto è la più desolante ve-
+            <lb facs="#z453" break="no"/>rità...
+            <lb facs="#z454" rend="indented"/>Ed è la verità pur troppo!
+         </p>
+         <metamark function="sectionDivider" facs="#z455">*</metamark>
+         <p xml:id="p_6_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z456"/>È certo che i nemici della democrazia si faranno
+            <lb facs="#z457"/>contro di questa un'arma dell'<title type="real" ref="coverlessListWork.xml#ammazzatoio"><hi rend="italic">Assommoir</hi></title>. Anzi
+            <lb facs="#z458"/>l'hanno già fatto. Alcuni corrispondenti di fogli mo-
+            <lb facs="#z459" break="no"/>derati italiani, hanno già intonata l'antifona:
+            <lb facs="#z460" rend="indented"/>— <q>Eccolo il popolo che voi o repubblicani lisciate,
+            <lb facs="#z461"/>da mattina a sera. Eccovelo in tutta la sua laida
+            <lb facs="#z462"/>realtà! Eccovi come mangiano, bevono, dormono gli
+            <lb facs="#z463"/>eroi delle vostre barricate! Che cosa volete ritrarne
+            <lb facs="#z464"/>da quest'idolo dai piedi di fango...?</q>
+            <lb facs="#z465" rend="indented"/>— <q>Che cosa?</q> — rispondiamo noi. La luce. La luce
+            <lb facs="#z466"/>che entra nel substrato sociale. La luce che mette in
+            <lb facs="#z467"/>fuga i lombrichi che hanno bisogno per vivere delle
+            <lb facs="#z468"/>tenebre. Che cosa...? Il sole che mette in dirotta
+            <lb facs="#z469"/>le upupe dei crepacci e le nottole dei comignoli o-
+            <lb facs="#z470" break="no"/>scuri. Che cosa?... L'aria che ossigena l'ambiente del-
+            <lb facs="#z471"/>le tombe e le tramuta in sacrarii.
+            <lb facs="#z472"/>Si, il popolaccio è così: proprio tale e quale colla
+            <lb facs="#z473"/>sua potentissima macchina intellettuale <persName type="real" ref="coverlessListPerson.xml#émileZola">E. Zola</persName> ce lo
+            <lb facs="#z474"/>fotografa in questo <rs type="work" ref="coverlessListWork.xml#ammazzatoio">volume</rs>. Ma chi lo ha reso tale...?
+            <lb facs="#z475"/>I vostri re, i vostri imperatori, i vostri borghesi, le
+            <lb facs="#z476"/>vostre spie, i vostri soldati: tutto ciò infine he for-
+            <lb facs="#z477" break="no"/>ma, sorregge, puntella la vostra monarchia, o la vo-
+            <lb facs="#z478" break="no"/>stra repubblica curvata sotto lo stivale di un mare-
+            <lb facs="#z479" break="no"/>sciallo battuto. Si, il quadro di <persName type="real" ref="coverlessListPerson.xml#émileZola">Zola</persName> è nero, tutto,
+            <lb facs="#z480"/>orridamente nero: ma chi vi ha passato su quella
+            <lb facs="#z481"/>tinta funerea, o meglio chi cancellandone tutti i co-
+            <lb facs="#z482" break="no"/>lori smaglianti della virtù, ha prodotto quella com-
+            <lb facs="#z483" break="no"/>pleta negazione di riflessi? Chi ha fatto l'ombra nel
+            <lb facs="#z484"/>cervello e sul capo del popolo...?
+         </p>
+         <metamark function="sectionDivider" facs="#z485">*</metamark>
+         <p xml:id="p_7_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z486"/>Il <rs type="work" ref="coverlessListWork.xml#ammazzatoio">libro</rs> di <persName type="real" ref="coverlessListPerson.xml#émileZola">Emilio Zola</persName> è un'orribile disarticola-
+            <lb facs="#z487" break="no"/>zione clinica d'una mascella cariata. L'uomo dell'arte
+            <lb facs="#z488"/>sa che l'operazione è spaventevolmente dolorosa, sa
+            <lb facs="#z489"/>che nulla di più agevole v'ha che il paziente soc-
+            <lb facs="#z490" break="no"/>comba sotto i ferri: ma ciò non monta. Senza questo
+            <lb facs="#z491"/>strazio — che pure può salvare una creature — nul-
+            <lb facs="#z492" break="no"/>la la salverebbe. La cancrena ha fatti troppo pro-
+            <lb facs="#z493"/>gressi: il <hi rend="italic">lupus</hi> ha divorato mezzo il viso. Dunque
+            <lb facs="#z494"/>bruciare e tagliare, tagliare e bruciare. Il <hi rend="italic">bistori</hi> e
+            <lb facs="#z495"/>la <hi rend="italic">pietra infernale</hi>, ecco i due soli serii e sufficienti
+            <lb facs="#z496"/>fattori della riabilitazione dei reietti.
+            <lb facs="#z497" rend="indented"/>E <persName type="real" ref="coverlessListPerson.xml#émileZola">Zola</persName> col suo <title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr" rend="italic">Assommoir</foreign></title> ha piantato il coltello
+            <lb facs="#z498"/>anatomico nelle viscere del refrattari, dei proletarii,
+            <lb facs="#z499"/>dei diseredati dalla fortuna: ha messo a nudo le lo-
+            <lb facs="#z500" break="no"/>ro piaghe: le ha classificate, spiegate, commentate.
+            <lb facs="#z501"/>Da questo solo esame, il filosofo, lo statista possono
+            <lb facs="#z502"/>indurre i rimedi eroici.
+            <lb facs="#z503" rend="indented"/>Ma c'è di più. Col terribile e cupo problema so-
+            <lb facs="#z504"/>ciale che minacciosamente si disegna all'orizzonte,
+            <lb facs="#z505"/>il <rs type="work" ref="coverlessListWork.xml#ammazzatoio">volume</rs> dello <persName type="real" ref="coverlessListPerson.xml#émileZola">Zola</persName> è un buco nell'avvenire, un gri-
+            <lb facs="#z506"/>do dall'arme a bordo di quel vascello del presente
+            <lb facs="#z507"/>che spinto dai formidabili venti del destino si va ma-
+            <lb facs="#z508" break="no"/>no mano sprofondando nella dubbiosa notte del fu-
+            <lb facs="#z509" break="no"/>turo....
+            <lb facs="#z510"/>Ascoltate, o potenti, la voce della nuova <persName type="mythological" ref="coverlessListPerson.xml#Cassandra">Cassan-
+            <lb facs="#z511" break="no"/>dra</persName>, ascoltatela per carità....
+         </p>
+         <pb xml:id="Farfalla_1877_0_3_5_42" facs="#s6"/>
+         <cb n="4" xml:id="col_1-p.42"/>
+         <metamark function="sectionDivider" facs="#z512">*</metamark>
+         <p xml:id="p_8_ammazzatoio" rend="first-line-indented">
+            <lb facs="#z513"/>Quanto a forma l'<title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr" rend="italic">Assommoir</foreign></title> è uno dei libri meglio
+            <lb facs="#z514"/>riusciti. <title ref="coverlessListWork.xml#laCuree"><foreign xml:lang="fr" rend="italic">La Curée</foreign></title>, <title ref="coverlessListWork.xml#ventreDeParis"><foreign xml:lang="fr"><hi rend="italic">Ventre de Paris</hi></foreign></title>, i <title ref="coverlessListWork.xml#rougonMacquart"><foreign xml:lang="fr"><hi rend="italic">Rougon-Mac-
+            <lb facs="#z515" break="no"/>quart</hi></foreign></title> non hanno neppure la metà del movimento
+            <lb facs="#z516"/>dello slancio che vivifica questa primizia che ci man-
+            <lb facs="#z517" break="no"/>da la letteratura francese...
+            <lb facs="#z518"/>Oggi l'<title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr" rend="italic">Assommoir</foreign></title> è da qualcuno portato ai sette
+            <lb facs="#z519" rend="indented"/>cieli: da altri adimato agli abissi.
+            <lb facs="#z520"/>L'avvenire sarà più categorico e deciso. Esso dirà
+            <lb facs="#z521" rend="indented"/>che l'<title ref="coverlessListWork.xml#ammazzatoio"><foreign xml:lang="fr" rend="italic">Assommoir</foreign></title> era ai giorni nostri un libro ne-
+            <lb facs="#z522" break="no"/>cessario.
+         </p>
+         </div>
+         <div type="closer" facs="#z523">
+            <signed>
+               <persName type="pseudonym" ref="coverlessListPerson.xml#Nimpha">Nimpha</persName>
+            </signed>
+         </div>
+      </body>
+   </text>
+  </TEI>
+  <TEI>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Il Copista</title>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-08">Agosto 2026</date>
+            </edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name ref="#NFB">Niccolò Filippeschi Barzan</name>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#UniPI">Università di
+					Pisa</authority>
+				<date when="2026">2026</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                  <analytic>
+                     <title level="a">Il copista</title>
+                     <author ref="coverlessListPerson.xml#Boemo">Boemo</author>
+                  </analytic>
+                  <monogr>
+                     <title level="j" ref="#farfalla">La Farfalla</title>
+                     <imprint>
+                        <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                        <date when="1876">1877</date>
+                     </imprint>
+                     <biblScope unit="volume">3</biblScope>
+                     <biblScope unit="issue">5</biblScope>
+                     <biblScope unit="page">42</biblScope>
+                  </monogr>
+               </biblStruct>
+            </listBibl>
+            
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>Codifica realizzata come progetto di esame per l'esame di codifica di testi.</p>
+        </projectDesc>
+        <editorialDecl>
+           <hyphenation>
+              <p>Si è scelto di mantenere i trattini di marcatura degli "a capo" in fine riga, in favore di una resa più fedele alla fonte primaria, e per una visualizzazione più corretta in html</p>
+           </hyphenation>
+           <normalization>
+              <p>Si è scelto di mantenere la resa grafica del maiuscolo anche nel testo e di
+                 esplicitarne la semantica con l'uso del tag corrispondente.</p>
+           </normalization>
+           <punctuation>
+              <p>Tutta la punteggiatura nella fonte originale è stata mantenuta e rappresentata
+                 usando il carattere corrispondente.</p>
+           </punctuation>
+           <quotation>
+              <p>Tutti i marcatori di discorso diretto sono stati mantenuti.</p>
+              <p>Si è scelto di usare il <tag>said</tag> per le occorrenze di discorso diretto, sia in caso di prosa che in caso di poesia</p>
+           </quotation>
+           <p>Si è scelto di usare lo standard anno-mese-giorno per le date.</p>
+           <interpretation>
+                  <p>Si è scelto di indicare con <tag>unclear</tag> le occorrenze di elementi poco chiari/assenti sulla fonte primaria, quali lettere illeggibili e parole incomplete. All'interno del <tag>unclear</tag> è indicata la parola completa/il carattere mancante.</p>
+               </interpretation>
+        </editorialDecl>
+     </encodingDesc>
+     <profileDesc>
+      <textClass>
+           <keywords>
+              <term type="text" subtype="entrata_bibliografica">Entrata bibliografica</term>
+           </keywords>
+			<keywords scheme="#ListTaxonomy">
+              <term type="themes" ref="coverlessTassonomia.xml#fotografia">Plagio</term>
+              <term type="themes" ref="coverlessTassonomia.xml#plagio">Fotografia</term>
+                  <term type="themes" ref="coverlessTassonomia.xml#poesia">Poesia</term>
+           </keywords>
+        </textClass>
+        <creation>
+           <placeName ref="coverlessListPlace.xml#CA">Bientina</placeName>
+           <date when="03-08-2026">3 Agosto 2026</date>
+        </creation>
+        <abstract>
+<p>In questa entrata bibliografica, Boemo racconta brevemente la storia di Luciano Arnaldi, giovane che diviene celebre per la sua produzione poetica; tuttavia, quest'ultima, si scopre essere una copia dell'opera di un giovane poeta morto pochi anni prima. Quindi, Luciano, ridicolizzato da tutta Torino, diventa un 'copista'.</p></abstract>
+        <langUsage>
+           <language ident="it">Italiano</language>
+           <language ident="la">Latino</language>
+        </langUsage>
+     </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface xml:id="s7">
+  <graphic xml:id="g7" url="Farfalla_1877_0_3_5_42.png" width="910px" height="1322px"/>
+
+  <zone xml:id="z524" ulx="143" uly="336" lrx="410" lry="362"/>
+<zone xml:id="z525" ulx="258" uly="362" lrx="303" lry="373"/>
+<zone xml:id="z526" ulx="240" uly="381" lrx="313" lry="398"/>
+<zone xml:id="z527" ulx="221" uly="404" lrx="342" lry="422"/>
+<zone xml:id="z528" ulx="127" uly="423" lrx="451" lry="443"/>
+<zone xml:id="z529" ulx="106" uly="437" lrx="447" lry="455"/>
+<zone xml:id="z530" ulx="110" uly="455" lrx="417" lry="468"/>
+<zone xml:id="z531" ulx="129" uly="468" lrx="448" lry="481"/>
+<zone xml:id="z532" ulx="109" uly="481" lrx="447" lry="493"/>
+<zone xml:id="z533" ulx="109" uly="493" lrx="448" lry="507"/>
+<zone xml:id="z534" ulx="113" uly="510" lrx="448" lry="521"/>
+<zone xml:id="z535" ulx="112" uly="522" lrx="449" lry="535"/>
+<zone xml:id="z536" ulx="113" uly="534" lrx="447" lry="546"/>
+<zone xml:id="z537" ulx="109" uly="548" lrx="349" lry="559"/>
+<zone xml:id="z538" ulx="130" uly="556" lrx="447" lry="571"/>
+<zone xml:id="z539" ulx="114" uly="573" lrx="448" lry="584"/>
+<zone xml:id="z540" ulx="114" uly="585" lrx="450" lry="597"/>
+<zone xml:id="z541" ulx="115" uly="596" lrx="447" lry="610"/>
+<zone xml:id="z542" ulx="113" uly="612" lrx="449" lry="625"/>
+<zone xml:id="z543" ulx="115" uly="625" lrx="449" lry="638"/>
+<zone xml:id="z544" ulx="116" uly="638" lrx="451" lry="650"/>
+<zone xml:id="z545" ulx="113" uly="650" lrx="438" lry="661"/>
+<zone xml:id="z546" ulx="132" uly="665" lrx="455" lry="674"/>
+<zone xml:id="z547" ulx="113" uly="677" lrx="451" lry="686"/>
+<zone xml:id="z548" ulx="114" uly="688" lrx="453" lry="699"/>
+<zone xml:id="z549" ulx="113" uly="700" lrx="452" lry="714"/>
+<zone xml:id="z550" ulx="115" uly="714" lrx="246" lry="725"/>
+<zone xml:id="z551" ulx="136" uly="726" lrx="451" lry="741"/>
+<zone xml:id="z552" ulx="114" uly="741" lrx="451" lry="753"/>
+<zone xml:id="z553" ulx="113" uly="755" lrx="452" lry="764"/>
+<zone xml:id="z554" ulx="117" uly="765" lrx="453" lry="780"/>
+<zone xml:id="z555" ulx="115" uly="778" lrx="453" lry="792"/>
+<zone xml:id="z556" ulx="117" uly="791" lrx="370" lry="805"/>
+<zone xml:id="z557" ulx="136" uly="804" lrx="453" lry="818"/>
+<zone xml:id="z558" ulx="113" uly="821" lrx="453" lry="833"/>
+<zone xml:id="z559" ulx="116" uly="830" lrx="454" lry="846"/>
+<zone xml:id="z560" ulx="115" uly="843" lrx="453" lry="859"/>
+<zone xml:id="z561" ulx="116" uly="854" lrx="457" lry="871"/>
+<zone xml:id="z562" ulx="117" uly="873" lrx="452" lry="887"/>
+<zone xml:id="z563" ulx="119" uly="889" lrx="453" lry="897"/>
+<zone xml:id="z564" ulx="114" uly="901" lrx="455" lry="910"/>
+<zone xml:id="z565" ulx="117" uly="910" lrx="453" lry="924"/>
+<zone xml:id="z566" ulx="117" uly="922" lrx="453" lry="937"/>
+<zone xml:id="z567" ulx="118" uly="935" lrx="177" lry="951"/>
+<zone xml:id="z568" ulx="137" uly="950" lrx="459" lry="960"/>
+<zone xml:id="z569" ulx="121" uly="963" lrx="456" lry="974"/>
+<zone xml:id="z570" ulx="114" uly="976" lrx="461" lry="988"/>
+<zone xml:id="z571" ulx="117" uly="989" lrx="458" lry="1002"/>
+<zone xml:id="z572" ulx="120" uly="1002" lrx="456" lry="1016"/>
+<zone xml:id="z573" ulx="120" uly="1018" lrx="455" lry="1027"/>
+<zone xml:id="z574" ulx="118" uly="1028" lrx="458" lry="1043"/>
+<zone xml:id="z575" ulx="119" uly="1040" lrx="457" lry="1056"/>
+<zone xml:id="z576" ulx="120" uly="1053" lrx="457" lry="1066"/>
+<zone xml:id="z577" ulx="119" uly="1070" lrx="457" lry="1081"/>
+<zone xml:id="z578" ulx="120" uly="1081" lrx="458" lry="1092"/>
+<zone xml:id="z579" ulx="121" uly="1093" lrx="398" lry="1105"/>
+<zone xml:id="z580" ulx="141" uly="1104" lrx="457" lry="1120"/>
+<zone xml:id="z581" ulx="119" uly="1121" lrx="461" lry="1130"/>
+<zone xml:id="z582" ulx="121" uly="1132" lrx="460" lry="1150"/>
+<zone xml:id="z583" ulx="120" uly="1143" lrx="461" lry="1159"/>
+<zone xml:id="z584" ulx="118" uly="1156" lrx="462" lry="1170"/>
+<zone xml:id="z585" ulx="119" uly="1169" lrx="461" lry="1184"/>
+<zone xml:id="z586" ulx="125" uly="1184" lrx="460" lry="1194"/>
+<zone xml:id="z587" ulx="125" uly="1195" lrx="462" lry="1212"/>
+<zone xml:id="z588" ulx="123" uly="1209" lrx="460" lry="1225"/>
+<zone xml:id="z589" ulx="480" uly="137" lrx="823" lry="152"/>
+<zone xml:id="z590" ulx="480" uly="149" lrx="821" lry="162"/>
+<zone xml:id="z591" ulx="482" uly="165" lrx="822" lry="176"/>
+<zone xml:id="z592" ulx="481" uly="175" lrx="821" lry="189"/>
+<zone xml:id="z593" ulx="484" uly="192" lrx="816" lry="200"/>
+<zone xml:id="z594" ulx="483" uly="202" lrx="819" lry="213"/>
+<zone xml:id="z595" ulx="483" uly="217" lrx="594" lry="226"/>
+<zone xml:id="z596" ulx="503" uly="226" lrx="821" lry="238"/>
+<zone xml:id="z597" ulx="480" uly="242" lrx="821" lry="252"/>
+<zone xml:id="z598" ulx="485" uly="252" lrx="820" lry="266"/>
+<zone xml:id="z599" ulx="482" uly="267" lrx="820" lry="277"/>
+<zone xml:id="z600" ulx="484" uly="280" lrx="822" lry="290"/>
+<zone xml:id="z601" ulx="484" uly="294" lrx="824" lry="304"/>
+<zone xml:id="z602" ulx="484" uly="307" lrx="827" lry="318"/>
+<zone xml:id="z603" ulx="485" uly="319" lrx="825" lry="332"/>
+<zone xml:id="z604" ulx="484" uly="335" lrx="822" lry="344"/>
+<zone xml:id="z605" ulx="484" uly="348" lrx="825" lry="357"/>
+<zone xml:id="z606" ulx="485" uly="360" lrx="511" lry="371"/>
+<zone xml:id="z607" ulx="502" uly="369" lrx="823" lry="382"/>
+<zone xml:id="z608" ulx="485" uly="384" lrx="826" lry="394"/>
+<zone xml:id="z609" ulx="483" uly="399" lrx="824" lry="408"/>
+<zone xml:id="z610" ulx="488" uly="410" lrx="695" lry="418"/>
+<zone xml:id="z611" ulx="508" uly="420" lrx="825" lry="433"/>
+<zone xml:id="z612" ulx="484" uly="435" lrx="826" lry="447"/>
+<zone xml:id="z613" ulx="486" uly="449" lrx="823" lry="461"/>
+<zone xml:id="z614" ulx="485" uly="459" lrx="823" lry="475"/>
+<zone xml:id="z615" ulx="486" uly="475" lrx="821" lry="486"/>
+<zone xml:id="z616" ulx="487" uly="490" lrx="821" lry="501"/>
+<zone xml:id="z617" ulx="485" uly="500" lrx="825" lry="511"/>
+<zone xml:id="z618" ulx="485" uly="514" lrx="826" lry="525"/>
+<zone xml:id="z619" ulx="488" uly="525" lrx="822" lry="538"/>
+<zone xml:id="z620" ulx="485" uly="542" lrx="822" lry="553"/>
+<zone xml:id="z621" ulx="486" uly="553" lrx="822" lry="564"/>
+<zone xml:id="z622" ulx="487" uly="564" lrx="680" lry="577"/>
+<zone xml:id="z623" ulx="506" uly="574" lrx="828" lry="588"/>
+<zone xml:id="z624" ulx="483" uly="586" lrx="828" lry="603"/>
+<zone xml:id="z625" ulx="486" uly="603" lrx="827" lry="615"/>
+<zone xml:id="z626" ulx="487" uly="615" lrx="606" lry="628"/>
+<zone xml:id="z627" ulx="505" uly="627" lrx="828" lry="639"/>
+<zone xml:id="z628" ulx="485" uly="643" lrx="827" lry="653"/>
+<zone xml:id="z629" ulx="486" uly="653" lrx="829" lry="664"/>
+<zone xml:id="z630" ulx="488" uly="669" lrx="785" lry="681"/>
+<zone xml:id="z631" ulx="507" uly="680" lrx="830" lry="692"/>
+<zone xml:id="z632" ulx="486" uly="697" lrx="827" lry="706"/>
+<zone xml:id="z633" ulx="485" uly="705" lrx="530" lry="720"/>
+<zone xml:id="z634" ulx="511" uly="719" lrx="828" lry="732"/>
+<zone xml:id="z635" ulx="487" uly="733" lrx="827" lry="745"/>
+<zone xml:id="z636" ulx="488" uly="744" lrx="829" lry="758"/>
+<zone xml:id="z637" ulx="488" uly="759" lrx="832" lry="771"/>
+<zone xml:id="z638" ulx="487" uly="772" lrx="728" lry="784"/>
+<zone xml:id="z639" ulx="509" uly="783" lrx="829" lry="800"/>
+<zone xml:id="z640" ulx="488" uly="799" lrx="829" lry="812"/>
+<zone xml:id="z641" ulx="490" uly="810" lrx="830" lry="827"/>
+<zone xml:id="z642" ulx="489" uly="823" lrx="829" lry="837"/>
+<zone xml:id="z643" ulx="490" uly="836" lrx="829" lry="851"/>
+<zone xml:id="z644" ulx="490" uly="849" lrx="827" lry="864"/>
+<zone xml:id="z645" ulx="489" uly="864" lrx="521" lry="879"/>
+<zone xml:id="z646" ulx="509" uly="874" lrx="830" lry="888"/>
+<zone xml:id="z647" ulx="488" uly="889" lrx="827" lry="901"/>
+<zone xml:id="z648" ulx="491" uly="905" lrx="826" lry="914"/>
+<zone xml:id="z649" ulx="489" uly="916" lrx="831" lry="928"/>
+<zone xml:id="z650" ulx="488" uly="930" lrx="830" lry="939"/>
+<zone xml:id="z651" ulx="492" uly="941" lrx="829" lry="952"/>
+<zone xml:id="z652" ulx="492" uly="953" lrx="658" lry="963"/>
+<zone xml:id="z653" ulx="744" uly="980" lrx="814" lry="999"/>
+
+
+</surface>
+
+   </facsimile>
+   <text>
+      <body>
+         <pb xml:id="Farfalla_1877_0_3_5_42_copista" facs="#s7"/>
+         <div type="intestazione">
+            <head type="main" facs="#z524" rend="uppercase">RACCONTI FANTASTICI</head>
+            <metamark function="sectionDivider" facs="#z525">—</metamark>
+         </div>
+         <div type="title">
+            <head type="subtitle" rend="uppercase" facs="#z526">IL COPISTA</head>
+            <head type="subtitle" facs="#z527">(Continuazione e fine).</head>
+         </div>
+         <cb n="1" corresp="#col_1-p.42"/>
+         <div type="text">
+            <p xml:id="p_1_copista" rend="first-line-indented">
+               <lb facs="#z528"/><persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Luciano Arnaldi</persName> era il figlio unico d'un fotogra-
+               <lb facs="#z529" break="no"/>fo — di quelli che fanno i ritratti ai soldati ed alle
+               <lb facs="#z530"/>serve a lire 4 la dozzina, pagamento anticipato.
+               <lb facs="#z531"/>La fotografia è qualche cosa di mezzo tra la pro-
+               <lb facs="#z532" rend="indented"/>fessione e il mestiere. Manovale, con velleità artisti-
+               <lb facs="#z533"/>che, — pittore, scultore ed architetto, la mercé del sole
+               <lb facs="#z534"/>e di un pò di collodio, — il fotografo ha sempre in
+               <lb facs="#z535"/>sè qualcosa del parrucchiere che ti riavvia i capelli,
+               <lb facs="#z536"/>della modista che prova l'abito alla tua signora, del
+               <lb facs="#z537"/>sarto che ti drappeggia un pastrano.
+               <lb facs="#z538"/>Per far che si faccia, il sole non è un pennello,
+               <lb facs="#z539" rend="indented"/>nè uno scalpello, nè un bulino, nè una squadra. Il
+               <lb facs="#z540"/>fotografo — essere rispettabilissimo, del resto, quan-
+               <lb facs="#z541" break="no"/>t'altri mai — copia come i suoi agnati d'arte scelgono
+               <lb facs="#z542"/>od inventano. Anzi, egli è parte passiva a tal punto
+               <lb facs="#z543" break="no"/>da risparmiarsi perfino la pena del copiare, lascian-
+               <lb facs="#z544" break="no"/>done il carico alla natura. Perciò, forse, il frutto fi-
+               <lb facs="#z545" break="no"/>nale delle sue fatiche indirette si chiamò <hi rend="italic">negativa</hi>.
+            </p>
+            <p xml:id="p_2_copista" rend="first-line-indented">
+               <lb facs="#z546"/>La moglie del nostro fotografo era ciò che sono
+               <lb facs="#z547"/>generalmente le moglie dei fotografi di cotale cate-
+               <lb facs="#z548" break="no"/>goria, — una maestra di lingua francese e di lettera-
+               <lb facs="#z549" break="no"/>tura italiana <distinct><foreign xml:lang="la" rend="italic">ad usum delphini</foreign></distinct>, a lire 1,50 per le-
+               <lb facs="#z550" break="no"/>zione — a domicilio.
+            </p>
+            <p xml:id="p_3_copista" rend="first-line-indented">
+               <lb facs="#z551"/>Messo tra l'<hi rend="italic">arte</hi> del padre e la <hi rend="italic">letteratura</hi> della
+               <lb facs="#z552"/>madre, <persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Luciano</persName> finì col ricevere un'educazione tutta
+               <lb facs="#z553"/><hi rend="italic">sui generis</hi>, una di quelle istruzioni superficiali e
+               <lb facs="#z554"/>ventose che prive di perfezionamento e di qualsiasi
+               <lb facs="#z555"/>pratica del mondo, fanno oggidì così spesso di un
+               <lb facs="#z556"/>giovanotto un vero sepolcro imbiancato.
+               <lb facs="#z557" rend="indented"/>A quindici anni, <persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Luciano</persName> era uscito di rettorica
+               <lb facs="#z558"/>con una menzione di lode fra mani, ed in testa una
+               <lb facs="#z559"/>decisa risoluzione di farla finita cogli aridi studi pri-
+               <lb facs="#z560" break="no"/>marii. In quella il babbo gli venne a morire; e lo
+               <lb facs="#z561"/><hi rend="italic">stabilimento</hi> fotografico passò, senza migliorare sen-
+               <lb facs="#z562" break="no"/>sibilmente la fama, alla direzione dell'unico commes-
+               <lb facs="#z563" break="no"/>so che aveva sino allora ajutato il padre di <persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Lucia-
+               <lb facs="#z564" break="no"/>no</persName> a perpetrar negative. Gli affarri andavano ma-
+               <lb facs="#z565" break="no"/>lino per la vedova e l'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">orfano</rs> <persName type="family" ref="coverlessListPerson.xml#arnaldi">Arnaldi</persName>, quando un bel
+               <lb facs="#z566"/>giorno <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">quest'ultimo</rs> si trovò essere di primo acchi-
+               <lb facs="#z567" break="no"/>to poeta.
+               <lb facs="#z568" rend="indented"/>Fra una ritoccatura d'occhi ed una di naso, parve
+               <lb facs="#z569"/>al nostro <persName type="family" ref="coverlessListPerson.xml#arnaldi">Arnaldi</persName> <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">figlio</rs> di sorprendere ne' palpiti del
+               <lb facs="#z570"/>suo cuore diciassettenne le vibrazioni misteriose d'un'ar-
+               <lb facs="#z571" break="no"/>pa eolia... Egli ne fece a sua madre — che l'ado-
+               <lb facs="#z572" break="no"/>rava — la confessione solenne; e in prova, le mise
+               <lb facs="#z573"/>sott'occhio certi suoi pezzetti rimati, senza capo nè
+               <lb facs="#z574"/>coda per dire il vero, ma saturi di quella elettricità
+               <lb facs="#z575"/>passionata che piace tanto alla donna. Dio, l'amore e
+               <lb facs="#z576"/>la patria, vi rappresentavano, s'intende, una parte
+               <lb facs="#z577"/>considerevole; e sorretti da un robusto pajo di gruc-
+               <lb facs="#z578" break="no"/>ce, que' versi prismatici potevano benissimo arrischia-
+               <lb facs="#z579" break="no"/>re il loro piccolo buon diavolo di cammino.
+            </p>
+            <p xml:id="p_4_copista" rend="first-line-indented">
+               <lb facs="#z580"/>la buona <choice><sic>siguora</sic><corr>signora</corr></choice> fu lesta a mettere in giro per
+               <lb facs="#z581"/>le case delle sue poche allieve l'immaturo parto fi-
+               <lb facs="#z582" break="no"/>gliale, susseguito a breve andare da lochii abbondanti
+               <lb facs="#z583"/>ed inesauribili. Qualche capo di famiglia, che si pic-
+               <lb facs="#z584" break="no"/>cava di buone lettere, — taluno dei professori di <persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Lu-
+               <lb facs="#z585" break="no"/>ciano</persName>, memore di qualche dozzina di ritratti gratuiti
+               <lb facs="#z586"/>ottenuti dal babbo in ricambio d'un po' d'indulgenza
+               <lb facs="#z587"/>verso il figliuolo — presero a farla da mecenati al
+               <lb facs="#z588"/>giovane cuitor delle muse; ed uno tra gli altri, che
+               <cb n="2" xml:id="col_2-p.42"/>
+               <lb facs="#z589"/>divideva il suo tempo ed il suo stipendio tra il non
+               <lb facs="#z590"/>far le lezioni e lo stampare un giornaletto scolastico
+               <lb facs="#z591"/>dove incensava indifferentemente tutti i ministri del-
+               <lb facs="#z592"/>la pubblica istruzione succedutisi dal 1848 in poi,
+               <lb facs="#z593"/>spinse l'entusiasmo sino al punto di offrire a <persName type="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">Luciano</persName>
+               <lb facs="#z594"/>Arnaldi la collaborazione gratuita nel suo periodico
+               <lb facs="#z595"/>— parte poetica.
+            </p>
+            <p xml:id="p_5_copista" rend="first-line-indented">
+               <lb facs="#z596"/>La fama del giovane <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">vate</rs> cresceva a vista d'oc-
+               <lb facs="#z597" break="no"/>chio, quasi come la calunnia, o come l'insalatina innaf-
+               <lb facs="#z598" break="no"/>fiata coll'acquavite; e l'orgoglio, il giubilo della vec-
+               <lb facs="#z599" break="no"/>chia sua madre esprimevansi con parole e con atti
+               <lb facs="#z560"/>che rasentavano la follia. La povera signora comin-
+               <lb facs="#z601" break="no"/>ciò a raccogliere i <choice><sic>materiaii</sic><corr>materiali</corr></choice> per servire ad un'ope-
+               <lb facs="#z602" break="no"/>ra biografica sulle madri degli uomini celebri, e già
+               <lb facs="#z603"/>la sua raccolta si trovava a buon punto, allorchè una
+               <lb facs="#z604"/>tremenda catastrofe sopravvenne a troncar tutte
+               <lb facs="#z605"/>quelle vite, e — pur troppo — ad accorciarle anco la
+               <lb facs="#z606"/>sua.
+            </p>
+            <p xml:id="p_6_copista" rend="first-line-indented">
+               <lb facs="#z607"/>Un bel mattino, anzi bruttissimo, l'articolo di fon-
+               <lb facs="#z608" break="no"/>do d'un altro giornaluccio didattico, diretto da un
+               <lb facs="#z609"/>professore <hi rend="italic">privatista</hi>, fu trovato, nel suo <hi rend="italic">impromptu</hi>,
+               <lb facs="#z610"/>un lavoretto de' più interessanti.
+               <lb facs="#z611"/>L'articolo era intitolato <title type="fictional"><hi rend="italic">Reminiscenze poetiche
+               <lb facs="#z612"/>d'un fanciullo-portento</hi></title>, e spartivasi in due colonne.
+               <lb facs="#z613"/>la prima riproduceva il testo fedele di cinque o sei
+               <lb facs="#z614"/>fra le ultime e più acclamate poesie di <persName type="family" ref="coverlessListPerson.xml#arnaldi">Luciano Ar-
+               <lb facs="#z615" break="no"/>naldi</persName>, con appiedi la firma di questo e la citazione
+               <lb facs="#z616"/>del giornaletto rivale su cui avevano veduta la luce;
+               <lb facs="#z617"/>la seconda, che n'era naturalmente la copia perfetta,
+               <lb facs="#z618"/>serviva a fare il raffronto col testo autentico, ch'era
+               <lb facs="#z619"/>dovuto alla penna di un giovine poeta piemontese
+               <lb facs="#z620"/>morto da una quindicina d'anni, e mal noto a torto,
+               <lb facs="#z621"/>come avviene di tanti, massime in questi tempi di
+               <lb facs="#z622"/>prosa invadente ed imperante.
+               <lb facs="#z623" rend="indented"/>Fu un colpo di fulmine pe' lettori del giornale go-
+               <lb facs="#z624" break="no"/>vernativo e per gli amministratori di <persName type="family" ref="coverlessListPerson.xml#arnaldi">Luciano</persName>; e fu una
+               <lb facs="#z625"/>coltellata al cuore per la vedova del fotografo, la
+               <lb facs="#z626"/>quale ne impazzì.
+            </p>
+            <p xml:id="p_7_copista" rend="first-line-indented">
+               <lb facs="#z627"/>Divenuto il ridicolo di tutta <placeName type="real" ref="coverlessListPlace.xml#torino">Torino</placeName>, respinto da
+               <lb facs="#z628"/>tutti, impossibile ovunque, chicchessia — ne' suoi
+               <lb facs="#z629"/>panni — sarebbe fuggito a nascondere in lontano
+               <lb facs="#z630"/>paese la propria vergogna ed il proprio fallo.
+               <lb facs="#z631" rend="indented"/><persName type="family" ref="coverlessListPerson.xml#arnaldi">Luciano</persName> ebbe la forza di resistere a quella deter-
+               <lb facs="#z632" break="no"/>minazione. Colpevole, ma non vigliacco: fu la sua
+               <lb facs="#z633"/>divisa.
+               <lb facs="#z634" rend="indented"/>E ceduto con tenue benefizio il paterno studio fo-
+               <lb facs="#z635" break="no"/>tografico al suo commesso, colla morte nell'anima
+               <lb facs="#z636"/>fece ricoverare la vecchia folle in una delle prima-
+               <lb facs="#z637" break="no"/>rie case di salute, ed aperse nel cuore della città il
+               <lb facs="#z638"/>suo botteghino d'amanuense pubblico.
+            </p>
+            <p xml:id="p_8_copista" rend="first-line-indented">
+               <lb facs="#z639"/>Da otto anni, solo nel silenzio del suo padiglione,
+               <lb facs="#z640"/>copiando da mane a sera, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#lucianoArnaldi">egli</rs> sopporta impassibile
+               <lb facs="#z641"/>gl'insulti, i frizzi, i sorrisi d'ironia, le intemperie e
+               <lb facs="#z642"/>le privazioni d'ogni maniera. Ed ha giurato di non
+               <lb facs="#z643"/>ismettere, che nel caso di guarigione della sua po-
+               <lb facs="#z644" break="no"/>vera madre — il quale pur troppo non si avvererà
+               <lb facs="#z645"/>mai.
+            </p>
+            <p xml:id="p_9_copista" rend="first-line-indented">
+               <lb facs="#z646"/>Questa dolorosa ed autentica storia io l'appresi
+               <lb facs="#z647"/>dalla bocca stessa di <persName type="family" ref="coverlessListPerson.xml#arnaldi">Luciano Arnaldi</persName>, la sera del
+               <lb facs="#z648"/>terzo giorno dacchè l'avea conosciuto, quando gli eb-
+               <lb facs="#z649" break="no"/>bi posto in mano la sue quindici lire, frutto di quelle
+               <lb facs="#z650"/>veglie micidiali ed inonorate ch'erano l'espiazione —
+               <lb facs="#z651"/>forzata in parte, in parte volontaria ed eroica —
+               <lb facs="#z652"/>d'un istante di debolezza!
+            </p>
+         </div>
+         <div type="closer" facs="#z653">
+            <signed>
+               <persName type="pseudonym" ref="coverlessListPerson.xml#Boemo">Boemo</persName>
+            </signed>
+         </div>
+      </body>
+   </text>
+  </TEI>
+</teiCorpus>
